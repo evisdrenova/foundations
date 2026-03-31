@@ -1,0 +1,30 @@
+% ======================================================================
+%
+%   PART I — THE DEEP LEARNING BREAKTHROUGH
+%
+% ======================================================================
+
+\phantomsection\addcontentsline{toc}{chapter}{The Deep Learning Breakthrough}
+\sectiondivider{The Deep Learning\\Breakthrough}{Vision \& Depth, 2012--2015}
+
+% --- Paper 1: AlexNet ---
+\phantomsection\addcontentsline{toc}{section}{AlexNet (2012)}
+
+\papersummary{AlexNet (2012)}{Before AlexNet, computer vision relied on hand-crafted features painstakingly designed by domain experts. In 2012, Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton shattered the status quo by entering the ImageNet Large Scale Visual Recognition Challenge with a deep convolutional neural network---and winning by a margin so large it was hard to dismiss as incremental.
+
+Their network reduced the top-5 error rate from 26\% to 15.3\%, a leap that single-handedly reignited interest in neural networks after decades of skepticism. AlexNet demonstrated that given enough data and GPU compute, learned representations could vastly outperform anything engineered by hand. It launched the deep learning revolution and set the template for every vision model that followed.}
+
+\papertitle{ImageNet Classification with Deep\\Convolutional Neural Networks}{Alex Krizhevsky, Ilya Sutskever, Geoffrey E.\ Hinton}{2012}{Our results suggest that our results can be improved simply by waiting for faster GPUs and bigger datasets to become available.}
+
+\includepaper{papers/01_alexnet.pdf}
+
+% --- Paper 2: ResNet ---
+\phantomsection\addcontentsline{toc}{section}{ResNet (2015)}
+
+\papersummary{ResNet (2015)}{By 2015, the deep learning community faced a paradox: adding more layers to a neural network should increase its capacity, yet in practice very deep networks performed \emph{worse} than shallower ones. Gradients vanished, training stalled, and simply stacking layers hit a hard ceiling.
+
+Kaiming He and colleagues at Microsoft Research solved this with an elegantly simple idea---skip connections that let information bypass layers entirely. Their Residual Network, or ResNet, trained networks with 152 layers where previous architectures struggled past 20. ResNet won the 2015 ImageNet challenge with a 3.57\% top-5 error rate, surpassing human-level performance for the first time. The residual connection became one of the most influential building blocks in all of deep learning, appearing in nearly every major architecture since.}
+
+\papertitle{Deep Residual Learning\\for Image Recognition}{Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun}{2015}{Driven by the significance of depth, a question arises: Is learning better networks as easy as stacking more layers?}
+
+\includepaper[4.5in]{papers/02_resnet.pdf}

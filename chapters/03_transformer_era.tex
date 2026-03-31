@@ -1,0 +1,30 @@
+% ======================================================================
+%
+%   PART III — THE TRANSFORMER ERA
+%
+% ======================================================================
+
+\phantomsection\addcontentsline{toc}{chapter}{The Transformer Era}
+\sectiondivider{The Transformer Era}{Architecture \& Pretraining, 2017--2018}
+
+% --- Paper 5: Transformers ---
+\phantomsection\addcontentsline{toc}{section}{Transformers (2017)}
+
+\papersummary{Transformers (2017)}{Recurrent neural networks processed sequences one token at a time, making them slow to train and prone to forgetting distant context. Attention had proven its value as an add-on, but no one had tried building an architecture entirely from attention alone.
+
+A team of eight researchers at Google did exactly that. ``Attention Is All You Need'' introduced the Transformer---a model that replaced recurrence with self-attention, allowing every token to directly interact with every other token in a single step. Multi-head attention, positional encodings, and the now-ubiquitous encoder--decoder structure were all introduced here. The Transformer trained faster, parallelized better, and outperformed recurrent models on translation benchmarks. It is, without exaggeration, the architecture that powers the modern AI era: GPT, BERT, and virtually every large language model descend directly from this paper.}
+
+\papertitle{Attention Is All You Need}{Ashish Vaswani, Noam Shazeer, Niki Parmar,\\Jakob Uszkoreit, Llion Jones, Aidan N.\ Gomez,\\Łukasz Kaiser, Illia Polosukhin}{2017}{We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.}
+
+\includepaper{papers/05_transformers.pdf}
+
+% --- Paper 6: BERT ---
+\phantomsection\addcontentsline{toc}{section}{BERT (2018)}
+
+\papersummary{BERT (2018)}{The Transformer gave the field a powerful architecture, but a question remained: what is the best way to \emph{pretrain} it so that it learns general-purpose language understanding? Previous approaches like GPT read text left-to-right, never seeing the full context around a word.
+
+BERT---Bidirectional Encoder Representations from Transformers---changed this by masking random words and training the model to predict them from both left and right context simultaneously. This bidirectional pretraining produced representations so rich that fine-tuning BERT on a downstream task with minimal additional data could beat purpose-built models across eleven NLP benchmarks. BERT made transfer learning the default paradigm in NLP: pretrain once on massive unlabeled text, then fine-tune cheaply for any task. It democratized state-of-the-art NLP and remains one of the most cited papers in the history of artificial intelligence.}
+
+\papertitle{BERT: Pre-training of Deep Bidirectional\\Transformers for Language Understanding}{Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova}{2018}{BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers.}
+
+\includepaper{papers/06_bert.pdf}

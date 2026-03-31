@@ -1,0 +1,19 @@
+% ======================================================================
+%
+%   PART V — ALIGNMENT
+%
+% ======================================================================
+
+\phantomsection\addcontentsline{toc}{chapter}{Alignment}
+\sectiondivider{Alignment}{Teaching Machines Human Values, 2022}
+
+% --- Paper 9: RLHF ---
+\phantomsection\addcontentsline{toc}{section}{RLHF (2022)}
+
+\papersummary{RLHF (2022)}{Large language models trained on internet text are remarkably capable---but they are not inherently \emph{helpful}. They hallucinate, follow harmful instructions, and produce outputs that technically match their training objective while completely missing what the user actually wants. Making models bigger only made this misalignment more dangerous.
+
+This paper from OpenAI introduced Reinforcement Learning from Human Feedback (RLHF) as a practical solution. Human labelers ranked model outputs by quality, and those rankings trained a reward model that could score any response. The language model was then fine-tuned using reinforcement learning to maximize this learned reward. The result---InstructGPT---was preferred by humans over a GPT-3 model 100 times its size. RLHF became the key technique that transformed raw language models into the helpful assistants we use today, and it remains central to the alignment of every major deployed model, including ChatGPT and Claude.}
+
+\papertitle{Training Language Models to Follow\\Instructions with Human Feedback}{Long Ouyang, Jeff Wu, Xu Jiang, et al.}{2022}{Making language models bigger does not inherently make them better at following a user's intent. In other words, these models are not aligned with their users.}
+
+\includepaper{papers/09_rlhf.pdf}

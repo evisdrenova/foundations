@@ -1,0 +1,18 @@
+\ttl@starttoc {default@1}
+\contentsline {chapter}{The Deep Learning Breakthrough}{5}{section*.1}%
+\contentsline {section}{AlexNet (2012)}{6}{section*.2}%
+\contentsline {section}{ResNet (2015)}{17}{section*.3}%
+\contentsline {chapter}{Sequence Modeling}{31}{section*.4}%
+\contentsline {section}{Seq2Seq (2014)}{32}{section*.5}%
+\contentsline {section}{Attention (2015)}{43}{section*.6}%
+\contentsline {chapter}{The Transformer Era}{60}{section*.7}%
+\contentsline {section}{Transformers (2017)}{61}{section*.8}%
+\contentsline {section}{BERT (2018)}{78}{section*.9}%
+\contentsline {chapter}{Scaling}{96}{section*.10}%
+\contentsline {section}{GPT-3 (2020)}{97}{section*.11}%
+\contentsline {section}{Scaling Laws (2020)}{174}{section*.12}%
+\contentsline {chapter}{Alignment}{206}{section*.13}%
+\contentsline {section}{RLHF (2022)}{207}{section*.14}%
+\contentsline {chapter}{Generative Models}{277}{section*.15}%
+\contentsline {section}{Diffusion Models (2020)}{278}{section*.16}%
+\contentsfinish 

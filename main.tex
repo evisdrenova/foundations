@@ -1,0 +1,333 @@
+\documentclass[11pt,openany,twoside]{book}
+
+% =====================================
+% Page setup — 6×9 inch trim for hardcover
+% =====================================
+\usepackage[
+  paperwidth=6in,
+  paperheight=9in,
+  inner=1in,
+  outer=0.75in,
+  top=0.85in,
+  bottom=0.85in,
+  bindingoffset=0.2in
+]{geometry}
+
+% =====================================
+% PDF embedding
+% =====================================
+\usepackage{pdfpages}
+
+% =====================================
+% Typography — elegant serif
+% =====================================
+\usepackage[T1]{fontenc}
+\usepackage{libertine}
+\usepackage{microtype}
+
+% =====================================
+% Colors
+% =====================================
+\usepackage{xcolor}
+\definecolor{chaptergray}{gray}{0.25}
+\definecolor{rulegold}{RGB}{140,120,83}
+\definecolor{subtlegray}{gray}{0.45}
+
+% =====================================
+% Ornaments & decorations
+% =====================================
+\usepackage{pgfornament}
+
+% =====================================
+% Header / footer
+% =====================================
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{{\small\color{subtlegray}\thepage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Plain style for chapter pages
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{{\small\color{subtlegray}\thepage}}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+% =====================================
+% TOC styling
+% =====================================
+\usepackage{titletoc}
+\usepackage{titlesec}
+
+\contentsmargin{0pt}
+
+\titlecontents{chapter}[0em]
+  {\vspace{1.2em}\large\bfseries}
+  {}
+  {}
+  {\hfill\contentspage}
+
+\titlecontents{section}[1.5em]
+  {\vspace{0.3em}}
+  {}
+  {}
+  {\titlerule*[0.7em]{.}\contentspage}
+
+% =====================================
+% Hyperlinks (for TOC clicks in digital version)
+% =====================================
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=false,
+  pdfborder={0 0 0},
+  pdftitle={Foundations},
+  pdfauthor={Personal Edition},
+  pdfsubject={Research That Defined Modern Machine Learning}
+}
+\usepackage{bookmark}
+
+% =====================================
+% Helper commands
+% =====================================
+
+% Ornamental rule
+\newcommand{\ornrule}{%
+  \begin{center}
+    \vspace{0.3em}
+    \pgfornament[width=1.8cm,color=rulegold]{75}
+    \vspace{0.3em}
+  \end{center}
+}
+
+% Section divider page (the big chapter opener)
+\newcommand{\sectiondivider}[2]{%
+  % #1 = Chapter title, #2 = Subtitle/description
+  \clearpage
+  \newgeometry{left=1in,right=1in,top=0.85in,bottom=0.85in}
+  \thispagestyle{empty}
+  \null
+  \vspace*{\fill}
+  \begin{center}
+    \pgfornament[width=2.5cm,color=rulegold]{71}\\[2em]
+    {\fontsize{28}{34}\selectfont\color{chaptergray}\textsc{#1}}\\[1em]
+    {\large\color{subtlegray}#2}\\[2em]
+    \pgfornament[width=2.5cm,color=rulegold]{72}
+  \end{center}
+  \vspace*{\fill}
+  \clearpage
+  \restoregeometry
+}
+
+% Per-paper summary page
+\newcommand{\papersummary}[2]{%
+  % #1 = Paper short name (e.g. "AlexNet (2012)"), #2 = Summary text
+  \clearpage
+  \newgeometry{left=1in,right=1in,top=0.85in,bottom=0.85in}
+  \thispagestyle{empty}
+  \null
+  \vspace*{0.3\textheight}
+  \begin{center}
+    {\Large\textsc{#1}}\\[0.5em]
+    \pgfornament[width=1.5cm,color=rulegold]{75}
+  \end{center}
+  \vspace{1.5em}
+  \begin{center}
+    \begin{minipage}{0.85\textwidth}
+      \setlength{\parindent}{0pt}
+      \setlength{\parskip}{0.8em}
+      \color{chaptergray}
+      #2
+    \end{minipage}
+  \end{center}
+  \vfill
+  \clearpage
+  \restoregeometry
+}
+
+% Per-paper title page
+\newcommand{\papertitle}[4]{%
+  % #1 = Paper title, #2 = Authors, #3 = Year, #4 = Quote
+  \clearpage
+  \newgeometry{left=1in,right=1in,top=0.85in,bottom=0.85in}
+  \thispagestyle{empty}
+  \null
+  \vspace*{\fill}
+  \begin{center}
+    {\color{rulegold}\rule{2in}{0.5pt}}\\[2em]
+    {\LARGE\bfseries #1}\\[1.2em]
+    {\large\color{subtlegray}#2}\\[0.8em]
+    {\normalsize\color{subtlegray}#3}\\[2em]
+    {\color{rulegold}\rule{2in}{0.5pt}}\\[2.5em]
+    \begin{minipage}{0.82\textwidth}
+      \centering
+      \textit{\color{chaptergray}``#4''}
+    \end{minipage}
+  \end{center}
+  \vspace*{\fill}
+  \clearpage
+  \restoregeometry
+}
+
+% Include a paper PDF
+% All pages are 6x9 (Lulu requirement). PDFs are scaled to fit with 0.5in safety margins.
+% #1 = optional width override (default 5in), #2 = file path
+\newcommand{\includepaper}[2][5in]{%
+  \includepdf[pages=-,pagecommand={\thispagestyle{empty}},width=#1]{#2}%
+}
+
+\begin{document}
+
+% =====================================
+% Half title page
+% =====================================
+\thispagestyle{empty}
+\newgeometry{left=1in,right=1in,top=0.85in,bottom=0.85in}
+\null
+\vspace*{0.3\textheight}
+\begin{center}
+  {\Huge\textsc{Foundations}}
+\end{center}
+\vspace*{\fill}
+\clearpage
+\restoregeometry
+
+% Blank verso
+\thispagestyle{empty}
+\null
+\clearpage
+
+% =====================================
+% Full title page
+% =====================================
+\begin{titlepage}
+\newgeometry{left=1in,right=1in,top=0.85in,bottom=0.85in}
+\centering
+\null
+\vspace*{1.5in}
+
+\pgfornament[width=2.5cm,color=rulegold]{71}\\[1.5em]
+
+{\fontsize{36}{42}\selectfont\textsc{Foundations}}\\[0.8em]
+
+{\color{rulegold}\rule{3in}{0.6pt}}\\[0.8em]
+
+{\Large Research That Defined\\[0.3em] Modern Machine Learning}\\[2em]
+
+\pgfornament[width=2.5cm,color=rulegold]{72}
+
+\vfill
+
+{\large\color{subtlegray} Collector's Edition}\\[0.5em]
+{\color{subtlegray}\the\year}
+
+\end{titlepage}
+\restoregeometry
+
+% =====================================
+% Copyright / personal use page
+% =====================================
+\clearpage
+\thispagestyle{empty}
+\newgeometry{left=1in,right=1in,top=0.85in,bottom=0.85in}
+\null
+\vspace*{1.5in}
+\begin{center}
+  {\small\color{subtlegray}
+  Personal archival edition.\\[0.4em]
+  Compiled for private reference and study.\\[0.8em]
+  All papers are the intellectual property of their respective authors\\
+  and are reproduced here under fair use for personal, non-commercial purposes.\\[1.5em]
+  Typeset in Linux Libertine.\\[0.3em]
+  Assembled with \LaTeX.
+  }
+\end{center}
+\vfill
+\restoregeometry
+\clearpage
+
+% =====================================
+% Table of contents
+% =====================================
+\newgeometry{left=1in,right=1in,top=0.85in,bottom=0.85in}
+\thispagestyle{empty}
+
+\begin{center}
+  \vspace*{0.5em}
+  {\Large\textsc{Contents}}\\[0.5em]
+  \pgfornament[width=1.5cm,color=rulegold]{75}
+\end{center}
+\vspace{1em}
+
+\startcontents
+\printcontents{}{0}{}
+
+\clearpage
+\restoregeometry
+
+% =====================================
+% Epigraph page
+% =====================================
+\clearpage
+\newgeometry{left=1in,right=1in,top=0.85in,bottom=0.85in}
+\thispagestyle{empty}
+\null
+\vspace*{2.5in}
+\begin{center}
+  \begin{minipage}{3.5in}
+    \centering
+    \textit{\large ``What I cannot create, I do not understand.''}\\[1em]
+    \textsc{\color{subtlegray}--- Richard Feynman}
+  \end{minipage}
+\end{center}
+\vspace*{\fill}
+\clearpage
+\restoregeometry
+
+\input{chapters/01_deep_learning}
+\input{chapters/02_sequence_modeling}
+\input{chapters/03_transformer_era}
+\input{chapters/04_scaling}
+\input{chapters/05_alignment}
+\input{chapters/06_generative_models}
+
+% =====================================
+% Colophon
+% =====================================
+\clearpage
+\newgeometry{left=1in,right=1in,top=0.85in,bottom=0.85in}
+\thispagestyle{empty}
+\null
+\vfill
+\begin{center}
+  \pgfornament[width=1.5cm,color=rulegold]{75}\\[2em]
+  {\small\color{subtlegray}
+  \textsc{Foundations}\\[0.6em]
+  Collector's Edition\\[1.2em]
+  This volume was compiled as a personal reference\\
+  celebrating the foundational papers of modern\\
+  artificial intelligence and machine learning.\\[1.2em]
+  Typeset in Linux Libertine using \LaTeX.\\[0.3em]
+  Ornaments by \texttt{pgfornament}.\\[1.2em]
+  Printed and bound as a 6\,\texttimes\,9 inch hardcover.
+  }\\[2em]
+  \pgfornament[width=1.5cm,color=rulegold]{75}
+\end{center}
+\vspace{1.5in}
+\clearpage
+\restoregeometry
+
+% =====================================
+% Pad to page count divisible by 4 (Lulu requirement)
+% =====================================
+\newcount\pagemod
+\pagemod=\value{page}
+\loop
+  \ifnum\numexpr\pagemod - 4*(\pagemod/4)\relax > 0
+    \thispagestyle{empty}\null\clearpage
+    \advance\pagemod by 1
+\repeat
+
+\end{document}

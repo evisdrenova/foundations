@@ -1,0 +1,19 @@
+% ======================================================================
+%
+%   PART VI — GENERATIVE MODELS
+%
+% ======================================================================
+
+\phantomsection\addcontentsline{toc}{chapter}{Generative Models}
+\sectiondivider{Generative Models}{From Noise to Creation, 2020}
+
+% --- Paper 10: Diffusion ---
+\phantomsection\addcontentsline{toc}{section}{Diffusion Models (2020)}
+
+\papersummary{Diffusion Models (2020)}{Generative adversarial networks (GANs) had dominated image generation for years, but they were notoriously difficult to train---prone to mode collapse, unstable gradients, and finicky hyperparameter tuning. The field needed a more principled approach.
+
+Jonathan Ho, Ajay Jain, and Pieter Abbeel found one by revisiting an idea from thermodynamics: systematically destroying data by adding noise, then learning to reverse the process step by step. Their denoising diffusion probabilistic model started from pure Gaussian noise and iteratively refined it into a crisp image, guided by a neural network trained to predict and remove noise at each step. The results matched or exceeded GANs in image quality while being far more stable to train. This paper laid the foundation for the generative AI explosion that followed---DALL-E 2, Stable Diffusion, and Midjourney all build directly on the diffusion framework introduced here.}
+
+\papertitle{Denoising Diffusion\\Probabilistic Models}{Jonathan Ho, Ajay Jain, Pieter Abbeel}{2020}{We show that diffusion models actually are capable of generating high quality samples, sometimes better than the published results on other types of generative models.}
+
+\includepaper{papers/10_diffusion.pdf}

@@ -1,0 +1,30 @@
+% ======================================================================
+%
+%   PART II — SEQUENCE MODELING
+%
+% ======================================================================
+
+\phantomsection\addcontentsline{toc}{chapter}{Sequence Modeling}
+\sectiondivider{Sequence Modeling}{Learning to Translate, 2014--2015}
+
+% --- Paper 3: Seq2Seq ---
+\phantomsection\addcontentsline{toc}{section}{Seq2Seq (2014)}
+
+\papersummary{Seq2Seq (2014)}{Before sequence-to-sequence learning, neural networks struggled with tasks where the input and output were both variable-length sequences---the bread and butter of language. Machine translation systems were elaborate pipelines of phrase tables, alignment models, and language models, each engineered and tuned separately.
+
+Ilya Sutskever, Oriol Vinyals, and Quoc Le showed that a single neural network could learn to translate by reading an entire sentence into a fixed-length vector, then decoding that vector into a sentence in another language. Their encoder--decoder architecture, built on LSTMs, achieved results competitive with state-of-the-art phrase-based systems despite having no built-in knowledge of grammar or translation rules. This paper established the foundational paradigm for neural sequence modeling and opened the door to end-to-end learning for language.}
+
+\papertitle{Sequence to Sequence Learning\\with Neural Networks}{Ilya Sutskever, Oriol Vinyals, Quoc V.\ Le}{2014}{A useful property of the LSTM is that it learns to map an input sentence of variable length into a fixed-dimensional vector representation.}
+
+\includepaper{papers/03_seq2seq.pdf}
+
+% --- Paper 4: Attention ---
+\phantomsection\addcontentsline{toc}{section}{Attention (2015)}
+
+\papersummary{Attention (2015)}{The seq2seq paradigm had a critical weakness: compressing an entire input sentence into a single fixed-length vector created an information bottleneck. Long sentences lost crucial details, and translation quality degraded as length increased.
+
+Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio proposed a mechanism that let the decoder \emph{look back} at the entire input sequence at each step, learning to focus on the most relevant parts. They called it attention. Rather than relying on a single summary vector, the model could dynamically attend to different source words as it generated each target word. This seemingly modest architectural change dramatically improved translation quality and introduced what would become the single most important concept in modern deep learning---the idea that would later power the Transformer and every large language model built since.}
+
+\papertitle{Neural Machine Translation by Jointly\\Learning to Align and Translate}{Dzmitry Bahdanau, Kyunghyun Cho, Yoshua Bengio}{2015}{It does not attempt to encode a whole input sentence into a single fixed-length vector. Instead, it encodes the input sentence into a sequence of vectors and chooses a subset of these vectors adaptively while decoding.}
+
+\includepaper{papers/04_attention.pdf}

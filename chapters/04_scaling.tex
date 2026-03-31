@@ -1,0 +1,30 @@
+% ======================================================================
+%
+%   PART IV — SCALING
+%
+% ======================================================================
+
+\phantomsection\addcontentsline{toc}{chapter}{Scaling}
+\sectiondivider{Scaling}{Power Laws \& Emergence, 2020}
+
+% --- Paper 7: GPT-3 ---
+\phantomsection\addcontentsline{toc}{section}{GPT-3 (2020)}
+
+\papersummary{GPT-3 (2020)}{GPT-2 had shown that language models could generate surprisingly coherent text. But OpenAI's next step was not a new architecture or training trick---it was simply making the model 100 times larger and seeing what happened.
+
+What happened was GPT-3. With 175 billion parameters, it could perform tasks it was never explicitly trained for: translating languages, writing code, answering trivia, even doing arithmetic---all from just a few examples provided in the prompt. This ``few-shot'' and ``in-context'' learning was qualitatively different from anything the field had seen. GPT-3 did not need fine-tuning; it needed only a well-crafted prompt. The paper forced a reckoning with a disarmingly simple hypothesis: that scale itself---more parameters, more data, more compute---might be the primary driver of capability. It launched the era of large language models and reshaped the entire AI industry.}
+
+\papertitle{Language Models\\are Few-Shot Learners}{Tom B.\ Brown, Benjamin Mann, Nick Ryder, et al.}{2020}{Humans can generally perform a new language task from only a few examples or from simple instructions---something which current NLP systems still largely struggle to do.}
+
+\includepaper[4.75in]{papers/07_gpt3.pdf}
+
+% --- Paper 8: Scaling Laws ---
+\phantomsection\addcontentsline{toc}{section}{Scaling Laws (2020)}
+
+\papersummary{Scaling Laws (2020)}{GPT-3 demonstrated that bigger models were more capable, but \emph{why} did scaling work, and \emph{how} predictably? This paper provided the answer in the form of precise mathematical relationships.
+
+Jared Kaplan and colleagues at OpenAI discovered that language model loss follows clean power laws as a function of model size, dataset size, and compute budget---relationships that hold over seven orders of magnitude. These were not vague trends but actionable equations: given a fixed compute budget, the paper could tell you exactly how to allocate parameters versus data for optimal performance. Scaling laws transformed large model training from expensive guesswork into engineering. They gave labs the confidence to invest hundreds of millions of dollars in training runs, knowing in advance roughly what performance to expect. This paper is the theoretical backbone of the scaling era.}
+
+\papertitle{Scaling Laws for\\Neural Language Models}{Jared Kaplan, Sam McCandlish, Tom Henighan, et al.}{2020}{The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude.}
+
+\includepaper[4.75in]{papers/08_scaling.pdf}
