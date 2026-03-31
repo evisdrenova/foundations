@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  30 MAR 2026 21:05
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  30 MAR 2026 21:27
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -648,7 +648,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip71
 )
-Package hyperref Info: Option `colorlinks' set `false' on input line 89.
+Package hyperref Info: Option `colorlinks' set `false' on input line 90.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/bookmark/bookmark.sty
 Package: bookmark 2023-12-10 v1.31 PDF bookmarks (HO)
 
@@ -658,7 +658,7 @@ File: bkm-pdftex.def 2023-12-10 v1.31 bookmark driver for pdfTeX and luaTeX (HO
 \BKM@id=\count329
 ))
 LaTeX Font Info:    Trying to load font information for T1+LinuxLibertineT-TLF 
-on input line 181.
+on input line 182.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/libertine/T1LinuxLibertineT-TLF.f
 d
@@ -666,31 +666,31 @@ File: T1LinuxLibertineT-TLF.fd 2017/03/20 (autoinst) Font definitions for T1/Li
 nuxLibertineT-TLF.
 )
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 10.95pt on input line 181.
+(Font)              scaled to size 10.95pt on input line 182.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count330
 ) (output/main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -763,13 +763,13 @@ Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 ))
 \c@mv@tabular=\count337
 \c@mv@boldtabular=\count338
-LaTeX Info: Redefining \microtypecontext on input line 181.
-Package microtype Info: Applying patch `item' on input line 181.
-Package microtype Info: Applying patch `toc' on input line 181.
-Package microtype Info: Applying patch `eqnum' on input line 181.
-Package microtype Info: Applying patch `footnote' on input line 181.
-Package microtype Info: Applying patch `verbatim' on input line 181.
-LaTeX Info: Redefining \microtypesetup on input line 181.
+LaTeX Info: Redefining \microtypecontext on input line 182.
+Package microtype Info: Applying patch `item' on input line 182.
+Package microtype Info: Applying patch `toc' on input line 182.
+Package microtype Info: Applying patch `eqnum' on input line 182.
+Package microtype Info: Applying patch `footnote' on input line 182.
+Package microtype Info: Applying patch `verbatim' on input line 182.
+LaTeX Info: Redefining \microtypesetup on input line 182.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -784,7 +784,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `LinuxLibertineT-TLF' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-Package hyperref Info: Link coloring OFF on input line 181.
+Package hyperref Info: Link coloring OFF on input line 182.
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: custom
@@ -818,9 +818,9 @@ Package hyperref Info: Link coloring OFF on input line 181.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 24.88pt on input line 191.
+(Font)              scaled to size 24.88pt on input line 192.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/sc' will be
-(Font)              scaled to size 24.88pt on input line 191.
+(Font)              scaled to size 24.88pt on input line 192.
  [1
 
 
@@ -865,27 +865,33 @@ al/texlive/2026/texmf-dist/fonts/enc/dvips/libertine/lbtn_ncsllp.enc}] [2
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgfornament/vectorian/vectorian
 71.pgf)
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 36.0pt on input line 213.
+(Font)              scaled to size 36.0pt on input line 214.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/sc' will be
-(Font)              scaled to size 36.0pt on input line 213.
+(Font)              scaled to size 36.0pt on input line 214.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 14.4pt on input line 217.
+(Font)              scaled to size 14.4pt on input line 218.
 
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgfornament/vectorian/vectorian
 72.pgf)
+<cover_art.png, id=17, 1541.76pt x 1027.84pt>
+File: cover_art.png Graphic file (type png)
+<use cover_art.png>
+Package pdftex.def Info: cover_art.png  used on input line 224.
+(pdftex.def)             Requested size: 289.08002pt x 192.71953pt.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 12.0pt on input line 223.
+(Font)              scaled to size 12.0pt on input line 228.
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.226 \end{titlepage}
+l.231 \end{titlepage}
                       [1
 
 
 
-{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/libertine/lbtn_76gpa5.enc}]
+{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/libertine/lbtn_76gpa5.enc} 
+<./cover_art.png (PNG copy)>]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: custom
@@ -919,24 +925,24 @@ l.226 \end{titlepage}
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 10.0pt on input line 239.
+(Font)              scaled to size 10.0pt on input line 244.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 244.
+(Font)              <7> on input line 249.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 244.
+(Font)              <5> on input line 249.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 7.0pt on input line 244.
+(Font)              scaled to size 7.0pt on input line 249.
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.2}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.248 \restoregeometry
+l.253 \restoregeometry
                        [2
 
 
@@ -975,7 +981,7 @@ l.248 \restoregeometry
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/sc' will be
-(Font)              scaled to size 14.4pt on input line 259.
+(Font)              scaled to size 14.4pt on input line 264.
 
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgfornament/vectorian/vectorian
 75.pgf)
@@ -1101,17 +1107,17 @@ Overfull \hbox (15.2752pt too wide) detected at line 17
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/it' will be
-(Font)              scaled to size 10.95pt on input line 281.
+(Font)              scaled to size 10.95pt on input line 286.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/it' will be
-(Font)              scaled to size 12.0pt on input line 281.
+(Font)              scaled to size 12.0pt on input line 286.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/sc' will be
-(Font)              scaled to size 10.95pt on input line 282.
+(Font)              scaled to size 10.95pt on input line 287.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <10.95> on input line 283.
+(Font)              <10.95> on input line 288.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 283.
+(Font)              <8> on input line 288.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 283.
+(Font)              <6> on input line 288.
  [4
 
 
@@ -1248,12 +1254,12 @@ LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/n' will be
 
 
 ]
-<papers/01_alexnet.pdf, id=95, 614.295pt x 794.97pt>
+<papers/01_alexnet.pdf, id=96, 614.295pt x 794.97pt>
 File: papers/01_alexnet.pdf Graphic file (type pdf)
 <use papers/01_alexnet.pdf>
 Package pdftex.def Info: papers/01_alexnet.pdf  used on input line 19.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
-<papers/01_alexnet.pdf, id=97, page=1, 614.295pt x 794.97pt>
+<papers/01_alexnet.pdf, id=98, page=1, 614.295pt x 794.97pt>
 File: papers/01_alexnet.pdf Graphic file (type pdf)
 <use papers/01_alexnet.pdf, page 1>
 Package pdftex.def Info: papers/01_alexnet.pdf , page1 used on input line 19.
@@ -1279,7 +1285,7 @@ Package pdftex.def Info: papers/01_alexnet.pdf , page1 used on input line 19.
 
 
  <./papers/01_alexnet.pdf>]
-<papers/01_alexnet.pdf, id=118, page=2, 614.295pt x 794.97pt>
+<papers/01_alexnet.pdf, id=119, page=2, 614.295pt x 794.97pt>
 File: papers/01_alexnet.pdf Graphic file (type pdf)
 <use papers/01_alexnet.pdf, page 2>
 Package pdftex.def Info: papers/01_alexnet.pdf , page2 used on input line 19.
@@ -1295,7 +1301,7 @@ Package pdftex.def Info: papers/01_alexnet.pdf , page2 used on input line 19.
  [9
 
  <./papers/01_alexnet.pdf>]
-<papers/01_alexnet.pdf, id=133, page=3, 614.295pt x 794.97pt>
+<papers/01_alexnet.pdf, id=134, page=3, 614.295pt x 794.97pt>
 File: papers/01_alexnet.pdf Graphic file (type pdf)
 <use papers/01_alexnet.pdf, page 3>
 Package pdftex.def Info: papers/01_alexnet.pdf , page3 used on input line 19.
@@ -1312,7 +1318,7 @@ Package pdftex.def Info: papers/01_alexnet.pdf , page3 used on input line 19.
 [10
 
  <./papers/01_alexnet.pdf>]
-<papers/01_alexnet.pdf, id=168, page=4, 614.295pt x 794.97pt>
+<papers/01_alexnet.pdf, id=169, page=4, 614.295pt x 794.97pt>
 File: papers/01_alexnet.pdf Graphic file (type pdf)
 <use papers/01_alexnet.pdf, page 4>
 Package pdftex.def Info: papers/01_alexnet.pdf , page4 used on input line 19.
@@ -1328,7 +1334,7 @@ Package pdftex.def Info: papers/01_alexnet.pdf , page4 used on input line 19.
  [11
 
  <./papers/01_alexnet.pdf>]
-<papers/01_alexnet.pdf, id=179, page=5, 614.295pt x 794.97pt>
+<papers/01_alexnet.pdf, id=180, page=5, 614.295pt x 794.97pt>
 File: papers/01_alexnet.pdf Graphic file (type pdf)
 <use papers/01_alexnet.pdf, page 5>
 Package pdftex.def Info: papers/01_alexnet.pdf , page5 used on input line 19.
@@ -1344,7 +1350,7 @@ Package pdftex.def Info: papers/01_alexnet.pdf , page5 used on input line 19.
  [12
 
  <./papers/01_alexnet.pdf>]
-<papers/01_alexnet.pdf, id=193, page=6, 614.295pt x 794.97pt>
+<papers/01_alexnet.pdf, id=194, page=6, 614.295pt x 794.97pt>
 File: papers/01_alexnet.pdf Graphic file (type pdf)
 <use papers/01_alexnet.pdf, page 6>
 Package pdftex.def Info: papers/01_alexnet.pdf , page6 used on input line 19.
@@ -1360,7 +1366,7 @@ Package pdftex.def Info: papers/01_alexnet.pdf , page6 used on input line 19.
  [13
 
  <./papers/01_alexnet.pdf>]
-<papers/01_alexnet.pdf, id=212, page=7, 614.295pt x 794.97pt>
+<papers/01_alexnet.pdf, id=213, page=7, 614.295pt x 794.97pt>
 File: papers/01_alexnet.pdf Graphic file (type pdf)
 <use papers/01_alexnet.pdf, page 7>
 Package pdftex.def Info: papers/01_alexnet.pdf , page7 used on input line 19.
@@ -1376,7 +1382,7 @@ Package pdftex.def Info: papers/01_alexnet.pdf , page7 used on input line 19.
  [14
 
  <./papers/01_alexnet.pdf>]
-<papers/01_alexnet.pdf, id=222, page=8, 614.295pt x 794.97pt>
+<papers/01_alexnet.pdf, id=223, page=8, 614.295pt x 794.97pt>
 File: papers/01_alexnet.pdf Graphic file (type pdf)
 <use papers/01_alexnet.pdf, page 8>
 Package pdftex.def Info: papers/01_alexnet.pdf , page8 used on input line 19.
@@ -1393,7 +1399,7 @@ Package pdftex.def Info: papers/01_alexnet.pdf , page8 used on input line 19.
 [15
 
  <./papers/01_alexnet.pdf>]
-<papers/01_alexnet.pdf, id=229, page=9, 614.295pt x 794.97pt>
+<papers/01_alexnet.pdf, id=230, page=9, 614.295pt x 794.97pt>
 File: papers/01_alexnet.pdf Graphic file (type pdf)
 <use papers/01_alexnet.pdf, page 9>
 Package pdftex.def Info: papers/01_alexnet.pdf , page9 used on input line 19.
@@ -1485,12 +1491,12 @@ Package pdftex.def Info: papers/01_alexnet.pdf , page9 used on input line 19.
 
 
 ]
-<papers/02_resnet.pdf, id=243, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=244, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf>
 Package pdftex.def Info: papers/02_resnet.pdf  used on input line 30.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
-<papers/02_resnet.pdf, id=245, page=1, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=246, page=1, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 1>
 Package pdftex.def Info: papers/02_resnet.pdf , page1 used on input line 30.
@@ -1516,7 +1522,7 @@ Package pdftex.def Info: papers/02_resnet.pdf , page1 used on input line 30.
 
 
  <./papers/02_resnet.pdf>]
-<papers/02_resnet.pdf, id=279, page=2, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=280, page=2, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 2>
 Package pdftex.def Info: papers/02_resnet.pdf , page2 used on input line 30.
@@ -1532,7 +1538,7 @@ Package pdftex.def Info: papers/02_resnet.pdf , page2 used on input line 30.
  [20
 
  <./papers/02_resnet.pdf>]
-<papers/02_resnet.pdf, id=325, page=3, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=326, page=3, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 3>
 Package pdftex.def Info: papers/02_resnet.pdf , page3 used on input line 30.
@@ -1549,7 +1555,7 @@ Package pdftex.def Info: papers/02_resnet.pdf , page3 used on input line 30.
 [21
 
  <./papers/02_resnet.pdf>]
-<papers/02_resnet.pdf, id=340, page=4, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=341, page=4, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 4>
 Package pdftex.def Info: papers/02_resnet.pdf , page4 used on input line 30.
@@ -1565,7 +1571,7 @@ Package pdftex.def Info: papers/02_resnet.pdf , page4 used on input line 30.
  [22
 
  <./papers/02_resnet.pdf>]
-<papers/02_resnet.pdf, id=360, page=5, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=361, page=5, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 5>
 Package pdftex.def Info: papers/02_resnet.pdf , page5 used on input line 30.
@@ -1581,7 +1587,7 @@ Package pdftex.def Info: papers/02_resnet.pdf , page5 used on input line 30.
  [23
 
  <./papers/02_resnet.pdf>]
-<papers/02_resnet.pdf, id=386, page=6, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=387, page=6, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 6>
 Package pdftex.def Info: papers/02_resnet.pdf , page6 used on input line 30.
@@ -1597,7 +1603,7 @@ Package pdftex.def Info: papers/02_resnet.pdf , page6 used on input line 30.
  [24
 
  <./papers/02_resnet.pdf>]
-<papers/02_resnet.pdf, id=419, page=7, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=420, page=7, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 7>
 Package pdftex.def Info: papers/02_resnet.pdf , page7 used on input line 30.
@@ -1613,7 +1619,7 @@ Package pdftex.def Info: papers/02_resnet.pdf , page7 used on input line 30.
  [25
 
  <./papers/02_resnet.pdf>]
-<papers/02_resnet.pdf, id=434, page=8, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=435, page=8, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 8>
 Package pdftex.def Info: papers/02_resnet.pdf , page8 used on input line 30.
@@ -1629,7 +1635,7 @@ Package pdftex.def Info: papers/02_resnet.pdf , page8 used on input line 30.
  [26
 
  <./papers/02_resnet.pdf>]
-<papers/02_resnet.pdf, id=460, page=9, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=461, page=9, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 9>
 Package pdftex.def Info: papers/02_resnet.pdf , page9 used on input line 30.
@@ -1645,7 +1651,7 @@ Package pdftex.def Info: papers/02_resnet.pdf , page9 used on input line 30.
  [27
 
  <./papers/02_resnet.pdf>]
-<papers/02_resnet.pdf, id=465, page=10, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=466, page=10, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 10>
 Package pdftex.def Info: papers/02_resnet.pdf , page10 used on input line 30.
@@ -1661,7 +1667,7 @@ Package pdftex.def Info: papers/02_resnet.pdf , page10 used on input line 30.
  [28
 
  <./papers/02_resnet.pdf>]
-<papers/02_resnet.pdf, id=470, page=11, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=471, page=11, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 11>
 Package pdftex.def Info: papers/02_resnet.pdf , page11 used on input line 30.
@@ -1677,7 +1683,7 @@ Package pdftex.def Info: papers/02_resnet.pdf , page11 used on input line 30.
  [29
 
  <./papers/02_resnet.pdf>]
-<papers/02_resnet.pdf, id=476, page=12, 614.295pt x 794.97pt>
+<papers/02_resnet.pdf, id=477, page=12, 614.295pt x 794.97pt>
 File: papers/02_resnet.pdf Graphic file (type pdf)
 <use papers/02_resnet.pdf, page 12>
 Package pdftex.def Info: papers/02_resnet.pdf , page12 used on input line 30.
@@ -1812,12 +1818,12 @@ Package pdftex.def Info: papers/02_resnet.pdf , page12 used on input line 30.
 
 
 ]
-<papers/03_seq2seq.pdf, id=494, 614.295pt x 794.97pt>
+<papers/03_seq2seq.pdf, id=495, 614.295pt x 794.97pt>
 File: papers/03_seq2seq.pdf Graphic file (type pdf)
 <use papers/03_seq2seq.pdf>
 Package pdftex.def Info: papers/03_seq2seq.pdf  used on input line 19.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
-<papers/03_seq2seq.pdf, id=496, page=1, 614.295pt x 794.97pt>
+<papers/03_seq2seq.pdf, id=497, page=1, 614.295pt x 794.97pt>
 File: papers/03_seq2seq.pdf Graphic file (type pdf)
 <use papers/03_seq2seq.pdf, page 1>
 Package pdftex.def Info: papers/03_seq2seq.pdf , page1 used on input line 19.
@@ -1843,7 +1849,7 @@ Package pdftex.def Info: papers/03_seq2seq.pdf , page1 used on input line 19.
 
 
  <./papers/03_seq2seq.pdf>]
-<papers/03_seq2seq.pdf, id=510, page=2, 614.295pt x 794.97pt>
+<papers/03_seq2seq.pdf, id=511, page=2, 614.295pt x 794.97pt>
 File: papers/03_seq2seq.pdf Graphic file (type pdf)
 <use papers/03_seq2seq.pdf, page 2>
 Package pdftex.def Info: papers/03_seq2seq.pdf , page2 used on input line 19.
@@ -1859,7 +1865,7 @@ Package pdftex.def Info: papers/03_seq2seq.pdf , page2 used on input line 19.
  [35
 
  <./papers/03_seq2seq.pdf>]
-<papers/03_seq2seq.pdf, id=516, page=3, 614.295pt x 794.97pt>
+<papers/03_seq2seq.pdf, id=517, page=3, 614.295pt x 794.97pt>
 File: papers/03_seq2seq.pdf Graphic file (type pdf)
 <use papers/03_seq2seq.pdf, page 3>
 Package pdftex.def Info: papers/03_seq2seq.pdf , page3 used on input line 19.
@@ -1875,7 +1881,7 @@ Package pdftex.def Info: papers/03_seq2seq.pdf , page3 used on input line 19.
 [36
 
  <./papers/03_seq2seq.pdf>]
-<papers/03_seq2seq.pdf, id=540, page=4, 614.295pt x 794.97pt>
+<papers/03_seq2seq.pdf, id=541, page=4, 614.295pt x 794.97pt>
 File: papers/03_seq2seq.pdf Graphic file (type pdf)
 <use papers/03_seq2seq.pdf, page 4>
 Package pdftex.def Info: papers/03_seq2seq.pdf , page4 used on input line 19.
@@ -1891,7 +1897,7 @@ Package pdftex.def Info: papers/03_seq2seq.pdf , page4 used on input line 19.
  [37
 
  <./papers/03_seq2seq.pdf>]
-<papers/03_seq2seq.pdf, id=545, page=5, 614.295pt x 794.97pt>
+<papers/03_seq2seq.pdf, id=546, page=5, 614.295pt x 794.97pt>
 File: papers/03_seq2seq.pdf Graphic file (type pdf)
 <use papers/03_seq2seq.pdf, page 5>
 Package pdftex.def Info: papers/03_seq2seq.pdf , page5 used on input line 19.
@@ -1907,7 +1913,7 @@ Package pdftex.def Info: papers/03_seq2seq.pdf , page5 used on input line 19.
  [38
 
  <./papers/03_seq2seq.pdf>]
-<papers/03_seq2seq.pdf, id=551, page=6, 614.295pt x 794.97pt>
+<papers/03_seq2seq.pdf, id=552, page=6, 614.295pt x 794.97pt>
 File: papers/03_seq2seq.pdf Graphic file (type pdf)
 <use papers/03_seq2seq.pdf, page 6>
 Package pdftex.def Info: papers/03_seq2seq.pdf , page6 used on input line 19.
@@ -1923,7 +1929,7 @@ Package pdftex.def Info: papers/03_seq2seq.pdf , page6 used on input line 19.
  [39
 
  <./papers/03_seq2seq.pdf>]
-<papers/03_seq2seq.pdf, id=560, page=7, 614.295pt x 794.97pt>
+<papers/03_seq2seq.pdf, id=561, page=7, 614.295pt x 794.97pt>
 File: papers/03_seq2seq.pdf Graphic file (type pdf)
 <use papers/03_seq2seq.pdf, page 7>
 Package pdftex.def Info: papers/03_seq2seq.pdf , page7 used on input line 19.
@@ -1939,7 +1945,7 @@ Package pdftex.def Info: papers/03_seq2seq.pdf , page7 used on input line 19.
  [40
 
  <./papers/03_seq2seq.pdf>]
-<papers/03_seq2seq.pdf, id=569, page=8, 614.295pt x 794.97pt>
+<papers/03_seq2seq.pdf, id=570, page=8, 614.295pt x 794.97pt>
 File: papers/03_seq2seq.pdf Graphic file (type pdf)
 <use papers/03_seq2seq.pdf, page 8>
 Package pdftex.def Info: papers/03_seq2seq.pdf , page8 used on input line 19.
@@ -1956,7 +1962,7 @@ Package pdftex.def Info: papers/03_seq2seq.pdf , page8 used on input line 19.
 [41
 
  <./papers/03_seq2seq.pdf>]
-<papers/03_seq2seq.pdf, id=575, page=9, 614.295pt x 794.97pt>
+<papers/03_seq2seq.pdf, id=576, page=9, 614.295pt x 794.97pt>
 File: papers/03_seq2seq.pdf Graphic file (type pdf)
 <use papers/03_seq2seq.pdf, page 9>
 Package pdftex.def Info: papers/03_seq2seq.pdf , page9 used on input line 19.
@@ -2048,12 +2054,12 @@ Package pdftex.def Info: papers/03_seq2seq.pdf , page9 used on input line 19.
 
 
 ]
-<papers/04_attention.pdf, id=588, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=589, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf>
 Package pdftex.def Info: papers/04_attention.pdf  used on input line 30.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
-<papers/04_attention.pdf, id=590, page=1, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=591, page=1, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 1>
 Package pdftex.def Info: papers/04_attention.pdf , page1 used on input line 30.
@@ -2084,7 +2090,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page1 used on input line 30.
 
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=612, page=2, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=613, page=2, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 2>
 Package pdftex.def Info: papers/04_attention.pdf , page2 used on input line 30.
@@ -2103,7 +2109,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page2 used on input line 30.
  [46
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=649, page=3, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=650, page=3, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 3>
 Package pdftex.def Info: papers/04_attention.pdf , page3 used on input line 30.
@@ -2122,7 +2128,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page3 used on input line 30.
  [47
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=679, page=4, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=680, page=4, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 4>
 Package pdftex.def Info: papers/04_attention.pdf , page4 used on input line 30.
@@ -2141,7 +2147,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page4 used on input line 30.
  [48
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=687, page=5, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=688, page=5, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 5>
 Package pdftex.def Info: papers/04_attention.pdf , page5 used on input line 30.
@@ -2160,7 +2166,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page5 used on input line 30.
  [49
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=703, page=6, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=704, page=6, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 6>
 Package pdftex.def Info: papers/04_attention.pdf , page6 used on input line 30.
@@ -2179,7 +2185,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page6 used on input line 30.
  [50
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=855, page=7, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=856, page=7, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 7>
 Package pdftex.def Info: papers/04_attention.pdf , page7 used on input line 30.
@@ -2198,7 +2204,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page7 used on input line 30.
  [51
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=860, page=8, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=861, page=8, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 8>
 Package pdftex.def Info: papers/04_attention.pdf , page8 used on input line 30.
@@ -2217,7 +2223,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page8 used on input line 30.
  [52
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=865, page=9, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=866, page=9, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 9>
 Package pdftex.def Info: papers/04_attention.pdf , page9 used on input line 30.
@@ -2236,7 +2242,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page9 used on input line 30.
  [53
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=871, page=10, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=872, page=10, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 10>
 Package pdftex.def Info: papers/04_attention.pdf , page10 used on input line 30
@@ -2256,7 +2262,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page10 used on input line 30
 [54
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=877, page=11, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=878, page=11, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 11>
 Package pdftex.def Info: papers/04_attention.pdf , page11 used on input line 30
@@ -2275,7 +2281,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page11 used on input line 30
  [55
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=882, page=12, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=883, page=12, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 12>
 Package pdftex.def Info: papers/04_attention.pdf , page12 used on input line 30
@@ -2294,7 +2300,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page12 used on input line 30
  [56
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=895, page=13, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=896, page=13, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 13>
 Package pdftex.def Info: papers/04_attention.pdf , page13 used on input line 30
@@ -2313,7 +2319,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page13 used on input line 30
  [57
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=900, page=14, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=901, page=14, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 14>
 Package pdftex.def Info: papers/04_attention.pdf , page14 used on input line 30
@@ -2332,7 +2338,7 @@ Package pdftex.def Info: papers/04_attention.pdf , page14 used on input line 30
  [58
 
  <./papers/04_attention.pdf>]
-<papers/04_attention.pdf, id=910, page=15, 614.295pt x 794.97pt>
+<papers/04_attention.pdf, id=911, page=15, 614.295pt x 794.97pt>
 File: papers/04_attention.pdf Graphic file (type pdf)
 <use papers/04_attention.pdf, page 15>
 Package pdftex.def Info: papers/04_attention.pdf , page15 used on input line 30
@@ -2469,12 +2475,12 @@ Package pdftex.def Info: papers/04_attention.pdf , page15 used on input line 30
 
 
 ]
-<papers/05_transformers.pdf, id=928, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=929, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf>
 Package pdftex.def Info: papers/05_transformers.pdf  used on input line 19.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
-<papers/05_transformers.pdf, id=930, page=1, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=931, page=1, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 1>
 Package pdftex.def Info: papers/05_transformers.pdf , page1 used on input line 
@@ -2505,7 +2511,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page1 used on input line
 
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=959, page=2, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=960, page=2, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 2>
 Package pdftex.def Info: papers/05_transformers.pdf , page2 used on input line 
@@ -2524,7 +2530,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page2 used on input line
  [64
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=984, page=3, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=985, page=3, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 3>
 Package pdftex.def Info: papers/05_transformers.pdf , page3 used on input line 
@@ -2543,7 +2549,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page3 used on input line
  [65
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=993, page=4, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=994, page=4, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 4>
 Package pdftex.def Info: papers/05_transformers.pdf , page4 used on input line 
@@ -2562,7 +2568,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page4 used on input line
  [66
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=1040, page=5, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=1041, page=5, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 5>
 Package pdftex.def Info: papers/05_transformers.pdf , page5 used on input line 
@@ -2581,7 +2587,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page5 used on input line
  [67
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=1049, page=6, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=1050, page=6, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 6>
 Package pdftex.def Info: papers/05_transformers.pdf , page6 used on input line 
@@ -2600,7 +2606,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page6 used on input line
  [68
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=1054, page=7, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=1055, page=7, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 7>
 Package pdftex.def Info: papers/05_transformers.pdf , page7 used on input line 
@@ -2620,7 +2626,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page7 used on input line
 [69
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=1059, page=8, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=1060, page=8, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 8>
 Package pdftex.def Info: papers/05_transformers.pdf , page8 used on input line 
@@ -2639,7 +2645,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page8 used on input line
  [70
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=1080, page=9, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=1081, page=9, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 9>
 Package pdftex.def Info: papers/05_transformers.pdf , page9 used on input line 
@@ -2659,7 +2665,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page9 used on input line
 [71
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=1086, page=10, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=1087, page=10, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 10>
 Package pdftex.def Info: papers/05_transformers.pdf , page10 used on input line
@@ -2678,7 +2684,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page10 used on input line
  [72
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=1095, page=11, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=1096, page=11, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 11>
 Package pdftex.def Info: papers/05_transformers.pdf , page11 used on input line
@@ -2698,7 +2704,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page11 used on input line
 [73
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=1100, page=12, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=1101, page=12, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 12>
 Package pdftex.def Info: papers/05_transformers.pdf , page12 used on input line
@@ -2717,7 +2723,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page12 used on input line
  [74
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=1105, page=13, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=1106, page=13, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 13>
 Package pdftex.def Info: papers/05_transformers.pdf , page13 used on input line
@@ -2737,7 +2743,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page13 used on input line
 [75
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=2403, page=14, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=2404, page=14, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 14>
 Package pdftex.def Info: papers/05_transformers.pdf , page14 used on input line
@@ -2756,7 +2762,7 @@ Package pdftex.def Info: papers/05_transformers.pdf , page14 used on input line
  [76
 
  <./papers/05_transformers.pdf>]
-<papers/05_transformers.pdf, id=4564, page=15, 614.295pt x 794.97pt>
+<papers/05_transformers.pdf, id=4565, page=15, 614.295pt x 794.97pt>
 File: papers/05_transformers.pdf Graphic file (type pdf)
 <use papers/05_transformers.pdf, page 15>
 Package pdftex.def Info: papers/05_transformers.pdf , page15 used on input line
@@ -2858,12 +2864,12 @@ sen-ta-tions from
 
 
 ]
-<papers/06_bert.pdf, id=6601, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6602, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf>
 Package pdftex.def Info: papers/06_bert.pdf  used on input line 30.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
-<papers/06_bert.pdf, id=6603, page=1, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6604, page=1, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 1>
 Package pdftex.def Info: papers/06_bert.pdf , page1 used on input line 30.
@@ -2889,7 +2895,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page1 used on input line 30.
 
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6626, page=2, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6627, page=2, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 2>
 Package pdftex.def Info: papers/06_bert.pdf , page2 used on input line 30.
@@ -2905,7 +2911,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page2 used on input line 30.
  [81
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6631, page=3, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6632, page=3, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 3>
 Package pdftex.def Info: papers/06_bert.pdf , page3 used on input line 30.
@@ -2921,7 +2927,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page3 used on input line 30.
  [82
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6717, page=4, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6718, page=4, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 4>
 Package pdftex.def Info: papers/06_bert.pdf , page4 used on input line 30.
@@ -2937,7 +2943,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page4 used on input line 30.
  [83
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6734, page=5, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6735, page=5, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 5>
 Package pdftex.def Info: papers/06_bert.pdf , page5 used on input line 30.
@@ -2953,7 +2959,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page5 used on input line 30.
  [84
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6766, page=6, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6767, page=6, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 6>
 Package pdftex.def Info: papers/06_bert.pdf , page6 used on input line 30.
@@ -2969,7 +2975,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page6 used on input line 30.
  [85
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6782, page=7, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6783, page=7, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 7>
 Package pdftex.def Info: papers/06_bert.pdf , page7 used on input line 30.
@@ -2985,7 +2991,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page7 used on input line 30.
  [86
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6800, page=8, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6801, page=8, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 8>
 Package pdftex.def Info: papers/06_bert.pdf , page8 used on input line 30.
@@ -3001,7 +3007,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page8 used on input line 30.
  [87
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6805, page=9, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6806, page=9, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 9>
 Package pdftex.def Info: papers/06_bert.pdf , page9 used on input line 30.
@@ -3018,7 +3024,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page9 used on input line 30.
 [88
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6810, page=10, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6811, page=10, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 10>
 Package pdftex.def Info: papers/06_bert.pdf , page10 used on input line 30.
@@ -3034,7 +3040,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page10 used on input line 30.
  [89
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6816, page=11, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6817, page=11, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 11>
 Package pdftex.def Info: papers/06_bert.pdf , page11 used on input line 30.
@@ -3050,7 +3056,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page11 used on input line 30.
  [90
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6821, page=12, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6822, page=12, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 12>
 Package pdftex.def Info: papers/06_bert.pdf , page12 used on input line 30.
@@ -3066,7 +3072,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page12 used on input line 30.
  [91
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6829, page=13, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6830, page=13, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 13>
 Package pdftex.def Info: papers/06_bert.pdf , page13 used on input line 30.
@@ -3082,7 +3088,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page13 used on input line 30.
  [92
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6847, page=14, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6848, page=14, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 14>
 Package pdftex.def Info: papers/06_bert.pdf , page14 used on input line 30.
@@ -3098,7 +3104,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page14 used on input line 30.
  [93
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6852, page=15, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6853, page=15, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 15>
 Package pdftex.def Info: papers/06_bert.pdf , page15 used on input line 30.
@@ -3114,7 +3120,7 @@ Package pdftex.def Info: papers/06_bert.pdf , page15 used on input line 30.
  [94
 
  <./papers/06_bert.pdf>]
-<papers/06_bert.pdf, id=6955, page=16, 597.50829pt x 845.0471pt>
+<papers/06_bert.pdf, id=6956, page=16, 597.50829pt x 845.0471pt>
 File: papers/06_bert.pdf Graphic file (type pdf)
 <use papers/06_bert.pdf, page 16>
 Package pdftex.def Info: papers/06_bert.pdf , page16 used on input line 30.
@@ -3249,12 +3255,12 @@ Package pdftex.def Info: papers/06_bert.pdf , page16 used on input line 30.
 
 
 ]
-<papers/07_gpt3.pdf, id=6979, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=6980, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf>
 Package pdftex.def Info: papers/07_gpt3.pdf  used on input line 19.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
-<papers/07_gpt3.pdf, id=6981, page=1, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=6982, page=1, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 1>
 Package pdftex.def Info: papers/07_gpt3.pdf , page1 used on input line 19.
@@ -3280,7 +3286,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page1 used on input line 19.
 
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7000, page=2, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7001, page=2, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 2>
 Package pdftex.def Info: papers/07_gpt3.pdf , page2 used on input line 19.
@@ -3296,7 +3302,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page2 used on input line 19.
  [100
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7005, page=3, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7006, page=3, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 3>
 Package pdftex.def Info: papers/07_gpt3.pdf , page3 used on input line 19.
@@ -3313,7 +3319,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page3 used on input line 19.
 [101
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7017, page=4, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7018, page=4, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 4>
 Package pdftex.def Info: papers/07_gpt3.pdf , page4 used on input line 19.
@@ -3329,7 +3335,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page4 used on input line 19.
  [102
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7025, page=5, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7026, page=5, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 5>
 Package pdftex.def Info: papers/07_gpt3.pdf , page5 used on input line 19.
@@ -3345,7 +3351,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page5 used on input line 19.
  [103
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7036, page=6, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7037, page=6, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 6>
 Package pdftex.def Info: papers/07_gpt3.pdf , page6 used on input line 19.
@@ -3361,7 +3367,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page6 used on input line 19.
  [104
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7044, page=7, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7045, page=7, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 7>
 Package pdftex.def Info: papers/07_gpt3.pdf , page7 used on input line 19.
@@ -3377,7 +3383,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page7 used on input line 19.
  [105
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7052, page=8, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7053, page=8, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 8>
 Package pdftex.def Info: papers/07_gpt3.pdf , page8 used on input line 19.
@@ -3393,7 +3399,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page8 used on input line 19.
  [106
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7065, page=9, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7066, page=9, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 9>
 Package pdftex.def Info: papers/07_gpt3.pdf , page9 used on input line 19.
@@ -3409,7 +3415,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page9 used on input line 19.
  [107
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7075, page=10, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7076, page=10, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 10>
 Package pdftex.def Info: papers/07_gpt3.pdf , page10 used on input line 19.
@@ -3425,7 +3431,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page10 used on input line 19.
  [108
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7086, page=11, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7087, page=11, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 11>
 Package pdftex.def Info: papers/07_gpt3.pdf , page11 used on input line 19.
@@ -3442,7 +3448,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page11 used on input line 19.
 [109
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7097, page=12, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7098, page=12, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 12>
 Package pdftex.def Info: papers/07_gpt3.pdf , page12 used on input line 19.
@@ -3458,7 +3464,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page12 used on input line 19.
  [110
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7105, page=13, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7106, page=13, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 13>
 Package pdftex.def Info: papers/07_gpt3.pdf , page13 used on input line 19.
@@ -3474,7 +3480,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page13 used on input line 19.
  [111
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7110, page=14, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7111, page=14, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 14>
 Package pdftex.def Info: papers/07_gpt3.pdf , page14 used on input line 19.
@@ -3490,7 +3496,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page14 used on input line 19.
  [112
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7118, page=15, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7119, page=15, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 15>
 Package pdftex.def Info: papers/07_gpt3.pdf , page15 used on input line 19.
@@ -3506,7 +3512,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page15 used on input line 19.
  [113
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7127, page=16, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7128, page=16, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 16>
 Package pdftex.def Info: papers/07_gpt3.pdf , page16 used on input line 19.
@@ -3522,7 +3528,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page16 used on input line 19.
  [114
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7135, page=17, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7136, page=17, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 17>
 Package pdftex.def Info: papers/07_gpt3.pdf , page17 used on input line 19.
@@ -3538,7 +3544,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page17 used on input line 19.
  [115
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7143, page=18, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7144, page=18, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 18>
 Package pdftex.def Info: papers/07_gpt3.pdf , page18 used on input line 19.
@@ -3554,7 +3560,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page18 used on input line 19.
  [116
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7148, page=19, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7149, page=19, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 19>
 Package pdftex.def Info: papers/07_gpt3.pdf , page19 used on input line 19.
@@ -3571,7 +3577,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page19 used on input line 19.
 [117
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7156, page=20, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7157, page=20, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 20>
 Package pdftex.def Info: papers/07_gpt3.pdf , page20 used on input line 19.
@@ -3587,7 +3593,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page20 used on input line 19.
  [118
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7164, page=21, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7165, page=21, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 21>
 Package pdftex.def Info: papers/07_gpt3.pdf , page21 used on input line 19.
@@ -3603,7 +3609,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page21 used on input line 19.
  [119
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7173, page=22, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7174, page=22, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 22>
 Package pdftex.def Info: papers/07_gpt3.pdf , page22 used on input line 19.
@@ -3619,7 +3625,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page22 used on input line 19.
  [120
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7181, page=23, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7182, page=23, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 23>
 Package pdftex.def Info: papers/07_gpt3.pdf , page23 used on input line 19.
@@ -3635,7 +3641,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page23 used on input line 19.
  [121
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7186, page=24, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7187, page=24, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 24>
 Package pdftex.def Info: papers/07_gpt3.pdf , page24 used on input line 19.
@@ -3651,7 +3657,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page24 used on input line 19.
  [122
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7194, page=25, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7195, page=25, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 25>
 Package pdftex.def Info: papers/07_gpt3.pdf , page25 used on input line 19.
@@ -3667,7 +3673,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page25 used on input line 19.
  [123
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7202, page=26, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7203, page=26, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 26>
 Package pdftex.def Info: papers/07_gpt3.pdf , page26 used on input line 19.
@@ -3683,7 +3689,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page26 used on input line 19.
  [124
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7207, page=27, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7208, page=27, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 27>
 Package pdftex.def Info: papers/07_gpt3.pdf , page27 used on input line 19.
@@ -3700,7 +3706,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page27 used on input line 19.
 [125
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7216, page=28, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7217, page=28, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 28>
 Package pdftex.def Info: papers/07_gpt3.pdf , page28 used on input line 19.
@@ -3716,7 +3722,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page28 used on input line 19.
  [126
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7285, page=29, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7286, page=29, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 29>
 Package pdftex.def Info: papers/07_gpt3.pdf , page29 used on input line 19.
@@ -3732,7 +3738,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page29 used on input line 19.
  [127
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7336, page=30, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7337, page=30, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 30>
 Package pdftex.def Info: papers/07_gpt3.pdf , page30 used on input line 19.
@@ -3748,7 +3754,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page30 used on input line 19.
  [128
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7341, page=31, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7342, page=31, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 31>
 Package pdftex.def Info: papers/07_gpt3.pdf , page31 used on input line 19.
@@ -3764,7 +3770,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page31 used on input line 19.
  [129
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7349, page=32, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7350, page=32, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 32>
 Package pdftex.def Info: papers/07_gpt3.pdf , page32 used on input line 19.
@@ -3780,7 +3786,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page32 used on input line 19.
  [130
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7358, page=33, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7359, page=33, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 33>
 Package pdftex.def Info: papers/07_gpt3.pdf , page33 used on input line 19.
@@ -3796,7 +3802,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page33 used on input line 19.
  [131
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7364, page=34, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7365, page=34, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 34>
 Package pdftex.def Info: papers/07_gpt3.pdf , page34 used on input line 19.
@@ -3812,7 +3818,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page34 used on input line 19.
  [132
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7369, page=35, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7370, page=35, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 35>
 Package pdftex.def Info: papers/07_gpt3.pdf , page35 used on input line 19.
@@ -3829,7 +3835,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page35 used on input line 19.
 [133
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7374, page=36, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7375, page=36, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 36>
 Package pdftex.def Info: papers/07_gpt3.pdf , page36 used on input line 19.
@@ -3845,7 +3851,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page36 used on input line 19.
  [134
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7388, page=37, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7389, page=37, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 37>
 Package pdftex.def Info: papers/07_gpt3.pdf , page37 used on input line 19.
@@ -3861,7 +3867,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page37 used on input line 19.
  [135
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7393, page=38, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7394, page=38, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 38>
 Package pdftex.def Info: papers/07_gpt3.pdf , page38 used on input line 19.
@@ -3877,7 +3883,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page38 used on input line 19.
  [136
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7401, page=39, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7402, page=39, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 39>
 Package pdftex.def Info: papers/07_gpt3.pdf , page39 used on input line 19.
@@ -3893,7 +3899,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page39 used on input line 19.
  [137
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7407, page=40, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7408, page=40, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 40>
 Package pdftex.def Info: papers/07_gpt3.pdf , page40 used on input line 19.
@@ -3909,7 +3915,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page40 used on input line 19.
  [138
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7412, page=41, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7413, page=41, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 41>
 Package pdftex.def Info: papers/07_gpt3.pdf , page41 used on input line 19.
@@ -3925,7 +3931,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page41 used on input line 19.
  [139
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7417, page=42, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7418, page=42, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 42>
 Package pdftex.def Info: papers/07_gpt3.pdf , page42 used on input line 19.
@@ -3941,7 +3947,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page42 used on input line 19.
  [140
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7422, page=43, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7423, page=43, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 43>
 Package pdftex.def Info: papers/07_gpt3.pdf , page43 used on input line 19.
@@ -3958,7 +3964,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page43 used on input line 19.
 [141
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7427, page=44, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7428, page=44, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 44>
 Package pdftex.def Info: papers/07_gpt3.pdf , page44 used on input line 19.
@@ -3974,7 +3980,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page44 used on input line 19.
  [142
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7432, page=45, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7433, page=45, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 45>
 Package pdftex.def Info: papers/07_gpt3.pdf , page45 used on input line 19.
@@ -3990,7 +3996,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page45 used on input line 19.
  [143
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7444, page=46, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7445, page=46, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 46>
 Package pdftex.def Info: papers/07_gpt3.pdf , page46 used on input line 19.
@@ -4006,7 +4012,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page46 used on input line 19.
  [144
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7449, page=47, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7450, page=47, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 47>
 Package pdftex.def Info: papers/07_gpt3.pdf , page47 used on input line 19.
@@ -4022,7 +4028,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page47 used on input line 19.
  [145
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7457, page=48, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7458, page=48, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 48>
 Package pdftex.def Info: papers/07_gpt3.pdf , page48 used on input line 19.
@@ -4038,7 +4044,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page48 used on input line 19.
  [146
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7462, page=49, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7463, page=49, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 49>
 Package pdftex.def Info: papers/07_gpt3.pdf , page49 used on input line 19.
@@ -4054,7 +4060,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page49 used on input line 19.
  [147
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7470, page=50, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7471, page=50, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 50>
 Package pdftex.def Info: papers/07_gpt3.pdf , page50 used on input line 19.
@@ -4070,7 +4076,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page50 used on input line 19.
  [148
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7475, page=51, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7476, page=51, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 51>
 Package pdftex.def Info: papers/07_gpt3.pdf , page51 used on input line 19.
@@ -4087,7 +4093,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page51 used on input line 19.
 [149
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7484, page=52, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7485, page=52, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 52>
 Package pdftex.def Info: papers/07_gpt3.pdf , page52 used on input line 19.
@@ -4103,7 +4109,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page52 used on input line 19.
  [150
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7489, page=53, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7490, page=53, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 53>
 Package pdftex.def Info: papers/07_gpt3.pdf , page53 used on input line 19.
@@ -4119,7 +4125,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page53 used on input line 19.
  [151
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7499, page=54, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7500, page=54, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 54>
 Package pdftex.def Info: papers/07_gpt3.pdf , page54 used on input line 19.
@@ -4135,7 +4141,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page54 used on input line 19.
  [152
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7504, page=55, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7505, page=55, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 55>
 Package pdftex.def Info: papers/07_gpt3.pdf , page55 used on input line 19.
@@ -4151,7 +4157,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page55 used on input line 19.
  [153
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7509, page=56, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7510, page=56, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 56>
 Package pdftex.def Info: papers/07_gpt3.pdf , page56 used on input line 19.
@@ -4167,7 +4173,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page56 used on input line 19.
  [154
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7514, page=57, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7515, page=57, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 57>
 Package pdftex.def Info: papers/07_gpt3.pdf , page57 used on input line 19.
@@ -4183,7 +4189,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page57 used on input line 19.
  [155
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7521, page=58, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7522, page=58, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 58>
 Package pdftex.def Info: papers/07_gpt3.pdf , page58 used on input line 19.
@@ -4199,7 +4205,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page58 used on input line 19.
  [156
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7526, page=59, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7527, page=59, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 59>
 Package pdftex.def Info: papers/07_gpt3.pdf , page59 used on input line 19.
@@ -4216,7 +4222,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page59 used on input line 19.
 [157
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7531, page=60, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7532, page=60, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 60>
 Package pdftex.def Info: papers/07_gpt3.pdf , page60 used on input line 19.
@@ -4232,7 +4238,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page60 used on input line 19.
  [158
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7536, page=61, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7537, page=61, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 61>
 Package pdftex.def Info: papers/07_gpt3.pdf , page61 used on input line 19.
@@ -4248,7 +4254,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page61 used on input line 19.
  [159
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7541, page=62, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7542, page=62, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 62>
 Package pdftex.def Info: papers/07_gpt3.pdf , page62 used on input line 19.
@@ -4264,7 +4270,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page62 used on input line 19.
  [160
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7546, page=63, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7547, page=63, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 63>
 Package pdftex.def Info: papers/07_gpt3.pdf , page63 used on input line 19.
@@ -4280,7 +4286,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page63 used on input line 19.
  [161
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7552, page=64, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7553, page=64, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 64>
 Package pdftex.def Info: papers/07_gpt3.pdf , page64 used on input line 19.
@@ -4296,7 +4302,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page64 used on input line 19.
  [162
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7582, page=65, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7583, page=65, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 65>
 Package pdftex.def Info: papers/07_gpt3.pdf , page65 used on input line 19.
@@ -4312,7 +4318,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page65 used on input line 19.
  [163
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7612, page=66, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7613, page=66, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 66>
 Package pdftex.def Info: papers/07_gpt3.pdf , page66 used on input line 19.
@@ -4328,7 +4334,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page66 used on input line 19.
  [164
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7640, page=67, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7641, page=67, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 67>
 Package pdftex.def Info: papers/07_gpt3.pdf , page67 used on input line 19.
@@ -4345,7 +4351,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page67 used on input line 19.
 [165
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7680, page=68, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7681, page=68, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 68>
 Package pdftex.def Info: papers/07_gpt3.pdf , page68 used on input line 19.
@@ -4361,7 +4367,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page68 used on input line 19.
  [166
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7685, page=69, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7686, page=69, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 69>
 Package pdftex.def Info: papers/07_gpt3.pdf , page69 used on input line 19.
@@ -4377,7 +4383,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page69 used on input line 19.
  [167
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7691, page=70, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7692, page=70, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 70>
 Package pdftex.def Info: papers/07_gpt3.pdf , page70 used on input line 19.
@@ -4393,7 +4399,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page70 used on input line 19.
  [168
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7696, page=71, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7697, page=71, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 71>
 Package pdftex.def Info: papers/07_gpt3.pdf , page71 used on input line 19.
@@ -4409,7 +4415,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page71 used on input line 19.
  [169
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7701, page=72, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7702, page=72, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 72>
 Package pdftex.def Info: papers/07_gpt3.pdf , page72 used on input line 19.
@@ -4425,7 +4431,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page72 used on input line 19.
  [170
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7706, page=73, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7707, page=73, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 73>
 Package pdftex.def Info: papers/07_gpt3.pdf , page73 used on input line 19.
@@ -4441,7 +4447,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page73 used on input line 19.
  [171
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7711, page=74, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7712, page=74, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 74>
 Package pdftex.def Info: papers/07_gpt3.pdf , page74 used on input line 19.
@@ -4457,7 +4463,7 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page74 used on input line 19.
  [172
 
  <./papers/07_gpt3.pdf>]
-<papers/07_gpt3.pdf, id=7716, page=75, 614.295pt x 794.97pt>
+<papers/07_gpt3.pdf, id=7717, page=75, 614.295pt x 794.97pt>
 File: papers/07_gpt3.pdf Graphic file (type pdf)
 <use papers/07_gpt3.pdf, page 75>
 Package pdftex.def Info: papers/07_gpt3.pdf , page75 used on input line 19.
@@ -4550,12 +4556,12 @@ Package pdftex.def Info: papers/07_gpt3.pdf , page75 used on input line 19.
 
 
 ]
-<papers/08_scaling.pdf, id=7730, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=7731, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf>
 Package pdftex.def Info: papers/08_scaling.pdf  used on input line 30.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
-<papers/08_scaling.pdf, id=7732, page=1, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=7733, page=1, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 1>
 Package pdftex.def Info: papers/08_scaling.pdf , page1 used on input line 30.
@@ -4581,7 +4587,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page1 used on input line 30.
 
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=7754, page=2, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=7755, page=2, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 2>
 Package pdftex.def Info: papers/08_scaling.pdf , page2 used on input line 30.
@@ -4597,7 +4603,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page2 used on input line 30.
  [177
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=7762, page=3, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=7763, page=3, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 3>
 Package pdftex.def Info: papers/08_scaling.pdf , page3 used on input line 30.
@@ -4613,7 +4619,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page3 used on input line 30.
  [178
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=7803, page=4, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=7804, page=4, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 4>
 Package pdftex.def Info: papers/08_scaling.pdf , page4 used on input line 30.
@@ -4629,7 +4635,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page4 used on input line 30.
  [179
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=7912, page=5, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=7913, page=5, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 5>
 Package pdftex.def Info: papers/08_scaling.pdf , page5 used on input line 30.
@@ -4645,7 +4651,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page5 used on input line 30.
  [180
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8019, page=6, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8020, page=6, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 6>
 Package pdftex.def Info: papers/08_scaling.pdf , page6 used on input line 30.
@@ -4661,7 +4667,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page6 used on input line 30.
  [181
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8024, page=7, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8025, page=7, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 7>
 Package pdftex.def Info: papers/08_scaling.pdf , page7 used on input line 30.
@@ -4677,7 +4683,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page7 used on input line 30.
  [182
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8029, page=8, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8030, page=8, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 8>
 Package pdftex.def Info: papers/08_scaling.pdf , page8 used on input line 30.
@@ -4693,7 +4699,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page8 used on input line 30.
  [183
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8170, page=9, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8171, page=9, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 9>
 Package pdftex.def Info: papers/08_scaling.pdf , page9 used on input line 30.
@@ -4709,7 +4715,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page9 used on input line 30.
  [184
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8217, page=10, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8218, page=10, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 10>
 Package pdftex.def Info: papers/08_scaling.pdf , page10 used on input line 30.
@@ -4725,7 +4731,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page10 used on input line 30.
  [185
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8313, page=11, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8314, page=11, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 11>
 Package pdftex.def Info: papers/08_scaling.pdf , page11 used on input line 30.
@@ -4741,7 +4747,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page11 used on input line 30.
  [186
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8440, page=12, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8441, page=12, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 12>
 Package pdftex.def Info: papers/08_scaling.pdf , page12 used on input line 30.
@@ -4757,7 +4763,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page12 used on input line 30.
  [187
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8540, page=13, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8541, page=13, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 13>
 Package pdftex.def Info: papers/08_scaling.pdf , page13 used on input line 30.
@@ -4773,7 +4779,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page13 used on input line 30.
  [188
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8546, page=14, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8547, page=14, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 14>
 Package pdftex.def Info: papers/08_scaling.pdf , page14 used on input line 30.
@@ -4789,7 +4795,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page14 used on input line 30.
  [189
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8657, page=15, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8658, page=15, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 15>
 Package pdftex.def Info: papers/08_scaling.pdf , page15 used on input line 30.
@@ -4806,7 +4812,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page15 used on input line 30.
 [190
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8762, page=16, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8763, page=16, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 16>
 Package pdftex.def Info: papers/08_scaling.pdf , page16 used on input line 30.
@@ -4822,7 +4828,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page16 used on input line 30.
  [191
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8898, page=17, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8899, page=17, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 17>
 Package pdftex.def Info: papers/08_scaling.pdf , page17 used on input line 30.
@@ -4838,7 +4844,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page17 used on input line 30.
  [192
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8933, page=18, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8934, page=18, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 18>
 Package pdftex.def Info: papers/08_scaling.pdf , page18 used on input line 30.
@@ -4854,7 +4860,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page18 used on input line 30.
  [193
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8941, page=19, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8942, page=19, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 19>
 Package pdftex.def Info: papers/08_scaling.pdf , page19 used on input line 30.
@@ -4870,7 +4876,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page19 used on input line 30.
  [194
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8946, page=20, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8947, page=20, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 20>
 Package pdftex.def Info: papers/08_scaling.pdf , page20 used on input line 30.
@@ -4886,7 +4892,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page20 used on input line 30.
  [195
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8954, page=21, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8955, page=21, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 21>
 Package pdftex.def Info: papers/08_scaling.pdf , page21 used on input line 30.
@@ -4902,7 +4908,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page21 used on input line 30.
  [196
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8964, page=22, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8965, page=22, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 22>
 Package pdftex.def Info: papers/08_scaling.pdf , page22 used on input line 30.
@@ -4918,7 +4924,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page22 used on input line 30.
  [197
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=8970, page=23, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=8971, page=23, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 23>
 Package pdftex.def Info: papers/08_scaling.pdf , page23 used on input line 30.
@@ -4934,7 +4940,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page23 used on input line 30.
  [198
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=9081, page=24, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=9082, page=24, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 24>
 Package pdftex.def Info: papers/08_scaling.pdf , page24 used on input line 30.
@@ -4950,7 +4956,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page24 used on input line 30.
  [199
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=9430, page=25, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=9431, page=25, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 25>
 Package pdftex.def Info: papers/08_scaling.pdf , page25 used on input line 30.
@@ -4966,7 +4972,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page25 used on input line 30.
  [200
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=9586, page=26, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=9587, page=26, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 26>
 Package pdftex.def Info: papers/08_scaling.pdf , page26 used on input line 30.
@@ -4982,7 +4988,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page26 used on input line 30.
  [201
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=9717, page=27, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=9718, page=27, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 27>
 Package pdftex.def Info: papers/08_scaling.pdf , page27 used on input line 30.
@@ -4998,7 +5004,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page27 used on input line 30.
  [202
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=9773, page=28, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=9774, page=28, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 28>
 Package pdftex.def Info: papers/08_scaling.pdf , page28 used on input line 30.
@@ -5014,7 +5020,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page28 used on input line 30.
  [203
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=9779, page=29, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=9780, page=29, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 29>
 Package pdftex.def Info: papers/08_scaling.pdf , page29 used on input line 30.
@@ -5030,7 +5036,7 @@ Package pdftex.def Info: papers/08_scaling.pdf , page29 used on input line 30.
  [204
 
  <./papers/08_scaling.pdf>]
-<papers/08_scaling.pdf, id=9784, page=30, 614.295pt x 794.97pt>
+<papers/08_scaling.pdf, id=9785, page=30, 614.295pt x 794.97pt>
 File: papers/08_scaling.pdf Graphic file (type pdf)
 <use papers/08_scaling.pdf, page 30>
 Package pdftex.def Info: papers/08_scaling.pdf , page30 used on input line 30.
@@ -5164,12 +5170,12 @@ Package pdftex.def Info: papers/08_scaling.pdf , page30 used on input line 30.
 
 
 ]
-<papers/09_rlhf.pdf, id=9802, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=9803, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf>
 Package pdftex.def Info: papers/09_rlhf.pdf  used on input line 19.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
-<papers/09_rlhf.pdf, id=9804, page=1, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=9805, page=1, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 1>
 Package pdftex.def Info: papers/09_rlhf.pdf , page1 used on input line 19.
@@ -5195,7 +5201,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page1 used on input line 19.
 
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=9830, page=2, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=9831, page=2, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 2>
 Package pdftex.def Info: papers/09_rlhf.pdf , page2 used on input line 19.
@@ -5211,7 +5217,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page2 used on input line 19.
  [210
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=9878, page=3, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=9879, page=3, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 3>
 Package pdftex.def Info: papers/09_rlhf.pdf , page3 used on input line 19.
@@ -5228,7 +5234,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page3 used on input line 19.
 [211
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10000, page=4, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10001, page=4, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 4>
 Package pdftex.def Info: papers/09_rlhf.pdf , page4 used on input line 19.
@@ -5244,7 +5250,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page4 used on input line 19.
  [212
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10008, page=5, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10009, page=5, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 5>
 Package pdftex.def Info: papers/09_rlhf.pdf , page5 used on input line 19.
@@ -5260,7 +5266,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page5 used on input line 19.
  [213
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10013, page=6, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10014, page=6, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 6>
 Package pdftex.def Info: papers/09_rlhf.pdf , page6 used on input line 19.
@@ -5276,7 +5282,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page6 used on input line 19.
  [214
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10018, page=7, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10019, page=7, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 7>
 Package pdftex.def Info: papers/09_rlhf.pdf , page7 used on input line 19.
@@ -5292,7 +5298,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page7 used on input line 19.
  [215
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10024, page=8, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10025, page=8, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 8>
 Package pdftex.def Info: papers/09_rlhf.pdf , page8 used on input line 19.
@@ -5308,7 +5314,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page8 used on input line 19.
  [216
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10062, page=9, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10063, page=9, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 9>
 Package pdftex.def Info: papers/09_rlhf.pdf , page9 used on input line 19.
@@ -5324,7 +5330,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page9 used on input line 19.
  [217
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10070, page=10, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10071, page=10, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 10>
 Package pdftex.def Info: papers/09_rlhf.pdf , page10 used on input line 19.
@@ -5340,7 +5346,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page10 used on input line 19.
  [218
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10078, page=11, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10079, page=11, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 11>
 Package pdftex.def Info: papers/09_rlhf.pdf , page11 used on input line 19.
@@ -5357,7 +5363,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page11 used on input line 19.
 [219
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10132, page=12, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10133, page=12, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 12>
 Package pdftex.def Info: papers/09_rlhf.pdf , page12 used on input line 19.
@@ -5373,7 +5379,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page12 used on input line 19.
  [220
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10220, page=13, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10221, page=13, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 13>
 Package pdftex.def Info: papers/09_rlhf.pdf , page13 used on input line 19.
@@ -5389,7 +5395,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page13 used on input line 19.
  [221
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10266, page=14, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10267, page=14, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 14>
 Package pdftex.def Info: papers/09_rlhf.pdf , page14 used on input line 19.
@@ -5405,7 +5411,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page14 used on input line 19.
  [222
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10314, page=15, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10315, page=15, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 15>
 Package pdftex.def Info: papers/09_rlhf.pdf , page15 used on input line 19.
@@ -5421,7 +5427,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page15 used on input line 19.
  [223
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10319, page=16, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10320, page=16, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 16>
 Package pdftex.def Info: papers/09_rlhf.pdf , page16 used on input line 19.
@@ -5437,7 +5443,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page16 used on input line 19.
  [224
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10324, page=17, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10325, page=17, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 17>
 Package pdftex.def Info: papers/09_rlhf.pdf , page17 used on input line 19.
@@ -5453,7 +5459,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page17 used on input line 19.
  [225
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10329, page=18, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10330, page=18, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 18>
 Package pdftex.def Info: papers/09_rlhf.pdf , page18 used on input line 19.
@@ -5469,7 +5475,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page18 used on input line 19.
  [226
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10334, page=19, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10335, page=19, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 19>
 Package pdftex.def Info: papers/09_rlhf.pdf , page19 used on input line 19.
@@ -5486,7 +5492,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page19 used on input line 19.
 [227
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10340, page=20, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10341, page=20, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 20>
 Package pdftex.def Info: papers/09_rlhf.pdf , page20 used on input line 19.
@@ -5502,7 +5508,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page20 used on input line 19.
  [228
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10345, page=21, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10346, page=21, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 21>
 Package pdftex.def Info: papers/09_rlhf.pdf , page21 used on input line 19.
@@ -5518,7 +5524,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page21 used on input line 19.
  [229
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10350, page=22, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10351, page=22, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 22>
 Package pdftex.def Info: papers/09_rlhf.pdf , page22 used on input line 19.
@@ -5534,7 +5540,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page22 used on input line 19.
  [230
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10355, page=23, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10356, page=23, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 23>
 Package pdftex.def Info: papers/09_rlhf.pdf , page23 used on input line 19.
@@ -5550,7 +5556,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page23 used on input line 19.
  [231
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10360, page=24, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10361, page=24, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 24>
 Package pdftex.def Info: papers/09_rlhf.pdf , page24 used on input line 19.
@@ -5566,7 +5572,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page24 used on input line 19.
  [232
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10365, page=25, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10366, page=25, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 25>
 Package pdftex.def Info: papers/09_rlhf.pdf , page25 used on input line 19.
@@ -5582,7 +5588,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page25 used on input line 19.
  [233
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10371, page=26, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10372, page=26, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 26>
 Package pdftex.def Info: papers/09_rlhf.pdf , page26 used on input line 19.
@@ -5598,7 +5604,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page26 used on input line 19.
  [234
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10376, page=27, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10377, page=27, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 27>
 Package pdftex.def Info: papers/09_rlhf.pdf , page27 used on input line 19.
@@ -5615,7 +5621,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page27 used on input line 19.
 [235
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10381, page=28, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10382, page=28, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 28>
 Package pdftex.def Info: papers/09_rlhf.pdf , page28 used on input line 19.
@@ -5631,7 +5637,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page28 used on input line 19.
  [236
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10386, page=29, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10387, page=29, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 29>
 Package pdftex.def Info: papers/09_rlhf.pdf , page29 used on input line 19.
@@ -5647,7 +5653,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page29 used on input line 19.
  [237
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10391, page=30, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10392, page=30, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 30>
 Package pdftex.def Info: papers/09_rlhf.pdf , page30 used on input line 19.
@@ -5663,7 +5669,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page30 used on input line 19.
  [238
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10396, page=31, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10397, page=31, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 31>
 Package pdftex.def Info: papers/09_rlhf.pdf , page31 used on input line 19.
@@ -5679,7 +5685,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page31 used on input line 19.
  [239
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10402, page=32, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10403, page=32, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 32>
 Package pdftex.def Info: papers/09_rlhf.pdf , page32 used on input line 19.
@@ -5695,7 +5701,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page32 used on input line 19.
  [240
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10407, page=33, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10408, page=33, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 33>
 Package pdftex.def Info: papers/09_rlhf.pdf , page33 used on input line 19.
@@ -5711,7 +5717,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page33 used on input line 19.
  [241
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10412, page=34, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10413, page=34, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 34>
 Package pdftex.def Info: papers/09_rlhf.pdf , page34 used on input line 19.
@@ -5727,7 +5733,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page34 used on input line 19.
  [242
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10417, page=35, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10418, page=35, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 35>
 Package pdftex.def Info: papers/09_rlhf.pdf , page35 used on input line 19.
@@ -5744,7 +5750,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page35 used on input line 19.
 [243
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10422, page=36, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10423, page=36, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 36>
 Package pdftex.def Info: papers/09_rlhf.pdf , page36 used on input line 19.
@@ -5760,7 +5766,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page36 used on input line 19.
  [244
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10427, page=37, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10428, page=37, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 37>
 Package pdftex.def Info: papers/09_rlhf.pdf , page37 used on input line 19.
@@ -5776,7 +5782,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page37 used on input line 19.
  [245
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10433, page=38, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10434, page=38, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 38>
 Package pdftex.def Info: papers/09_rlhf.pdf , page38 used on input line 19.
@@ -5792,7 +5798,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page38 used on input line 19.
  [246
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10438, page=39, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10439, page=39, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 39>
 Package pdftex.def Info: papers/09_rlhf.pdf , page39 used on input line 19.
@@ -5808,7 +5814,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page39 used on input line 19.
  [247
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10448, page=40, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10449, page=40, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 40>
 Package pdftex.def Info: papers/09_rlhf.pdf , page40 used on input line 19.
@@ -5824,7 +5830,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page40 used on input line 19.
  [248
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10453, page=41, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10454, page=41, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 41>
 Package pdftex.def Info: papers/09_rlhf.pdf , page41 used on input line 19.
@@ -5840,7 +5846,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page41 used on input line 19.
  [249
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10458, page=42, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10459, page=42, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 42>
 Package pdftex.def Info: papers/09_rlhf.pdf , page42 used on input line 19.
@@ -5856,7 +5862,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page42 used on input line 19.
  [250
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10463, page=43, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10464, page=43, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 43>
 Package pdftex.def Info: papers/09_rlhf.pdf , page43 used on input line 19.
@@ -5873,7 +5879,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page43 used on input line 19.
 [251
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10508, page=44, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10509, page=44, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 44>
 Package pdftex.def Info: papers/09_rlhf.pdf , page44 used on input line 19.
@@ -5889,7 +5895,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page44 used on input line 19.
  [252
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10513, page=45, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10514, page=45, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 45>
 Package pdftex.def Info: papers/09_rlhf.pdf , page45 used on input line 19.
@@ -5905,7 +5911,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page45 used on input line 19.
  [253
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10518, page=46, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10519, page=46, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 46>
 Package pdftex.def Info: papers/09_rlhf.pdf , page46 used on input line 19.
@@ -5921,7 +5927,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page46 used on input line 19.
  [254
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10523, page=47, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10524, page=47, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 47>
 Package pdftex.def Info: papers/09_rlhf.pdf , page47 used on input line 19.
@@ -5937,7 +5943,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page47 used on input line 19.
  [255
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10528, page=48, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10529, page=48, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 48>
 Package pdftex.def Info: papers/09_rlhf.pdf , page48 used on input line 19.
@@ -5953,7 +5959,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page48 used on input line 19.
  [256
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10533, page=49, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10534, page=49, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 49>
 Package pdftex.def Info: papers/09_rlhf.pdf , page49 used on input line 19.
@@ -5969,7 +5975,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page49 used on input line 19.
  [257
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10539, page=50, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10540, page=50, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 50>
 Package pdftex.def Info: papers/09_rlhf.pdf , page50 used on input line 19.
@@ -5985,7 +5991,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page50 used on input line 19.
  [258
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10544, page=51, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10545, page=51, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 51>
 Package pdftex.def Info: papers/09_rlhf.pdf , page51 used on input line 19.
@@ -6002,7 +6008,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page51 used on input line 19.
 [259
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10608, page=52, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10609, page=52, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 52>
 Package pdftex.def Info: papers/09_rlhf.pdf , page52 used on input line 19.
@@ -6018,7 +6024,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page52 used on input line 19.
  [260
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10672, page=53, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10673, page=53, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 53>
 Package pdftex.def Info: papers/09_rlhf.pdf , page53 used on input line 19.
@@ -6034,7 +6040,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page53 used on input line 19.
  [261
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10727, page=54, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10728, page=54, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 54>
 Package pdftex.def Info: papers/09_rlhf.pdf , page54 used on input line 19.
@@ -6050,7 +6056,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page54 used on input line 19.
  [262
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10831, page=55, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10832, page=55, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 55>
 Package pdftex.def Info: papers/09_rlhf.pdf , page55 used on input line 19.
@@ -6066,7 +6072,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page55 used on input line 19.
  [263
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10928, page=56, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10929, page=56, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 56>
 Package pdftex.def Info: papers/09_rlhf.pdf , page56 used on input line 19.
@@ -6082,7 +6088,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page56 used on input line 19.
  [264
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=10933, page=57, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=10934, page=57, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 57>
 Package pdftex.def Info: papers/09_rlhf.pdf , page57 used on input line 19.
@@ -6098,7 +6104,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page57 used on input line 19.
  [265
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=11038, page=58, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=11039, page=58, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 58>
 Package pdftex.def Info: papers/09_rlhf.pdf , page58 used on input line 19.
@@ -6114,7 +6120,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page58 used on input line 19.
  [266
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=11084, page=59, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=11085, page=59, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 59>
 Package pdftex.def Info: papers/09_rlhf.pdf , page59 used on input line 19.
@@ -6131,7 +6137,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page59 used on input line 19.
 [267
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=11131, page=60, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=11132, page=60, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 60>
 Package pdftex.def Info: papers/09_rlhf.pdf , page60 used on input line 19.
@@ -6147,7 +6153,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page60 used on input line 19.
  [268
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=11224, page=61, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=11225, page=61, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 61>
 Package pdftex.def Info: papers/09_rlhf.pdf , page61 used on input line 19.
@@ -6163,7 +6169,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page61 used on input line 19.
  [269
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=11230, page=62, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=11231, page=62, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 62>
 Package pdftex.def Info: papers/09_rlhf.pdf , page62 used on input line 19.
@@ -6179,7 +6185,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page62 used on input line 19.
  [270
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=11235, page=63, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=11236, page=63, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 63>
 Package pdftex.def Info: papers/09_rlhf.pdf , page63 used on input line 19.
@@ -6195,7 +6201,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page63 used on input line 19.
  [271
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=11240, page=64, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=11241, page=64, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 64>
 Package pdftex.def Info: papers/09_rlhf.pdf , page64 used on input line 19.
@@ -6211,7 +6217,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page64 used on input line 19.
  [272
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=11245, page=65, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=11246, page=65, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 65>
 Package pdftex.def Info: papers/09_rlhf.pdf , page65 used on input line 19.
@@ -6227,7 +6233,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page65 used on input line 19.
  [273
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=11250, page=66, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=11251, page=66, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 66>
 Package pdftex.def Info: papers/09_rlhf.pdf , page66 used on input line 19.
@@ -6243,7 +6249,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page66 used on input line 19.
  [274
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=11255, page=67, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=11256, page=67, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 67>
 Package pdftex.def Info: papers/09_rlhf.pdf , page67 used on input line 19.
@@ -6260,7 +6266,7 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page67 used on input line 19.
 [275
 
  <./papers/09_rlhf.pdf>]
-<papers/09_rlhf.pdf, id=11261, page=68, 614.295pt x 794.97pt>
+<papers/09_rlhf.pdf, id=11262, page=68, 614.295pt x 794.97pt>
 File: papers/09_rlhf.pdf Graphic file (type pdf)
 <use papers/09_rlhf.pdf, page 68>
 Package pdftex.def Info: papers/09_rlhf.pdf , page68 used on input line 19.
@@ -6395,12 +6401,12 @@ Package pdftex.def Info: papers/09_rlhf.pdf , page68 used on input line 19.
 
 
 ]
-<papers/10_diffusion.pdf, id=11278, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11279, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf>
 Package pdftex.def Info: papers/10_diffusion.pdf  used on input line 19.
 (pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
-<papers/10_diffusion.pdf, id=11280, page=1, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11281, page=1, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 1>
 Package pdftex.def Info: papers/10_diffusion.pdf , page1 used on input line 19.
@@ -6431,7 +6437,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page1 used on input line 19.
 
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11306, page=2, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11307, page=2, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 2>
 Package pdftex.def Info: papers/10_diffusion.pdf , page2 used on input line 19.
@@ -6450,7 +6456,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page2 used on input line 19.
  [281
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11463, page=3, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11464, page=3, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 3>
 Package pdftex.def Info: papers/10_diffusion.pdf , page3 used on input line 19.
@@ -6469,7 +6475,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page3 used on input line 19.
  [282
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11485, page=4, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11486, page=4, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 4>
 Package pdftex.def Info: papers/10_diffusion.pdf , page4 used on input line 19.
@@ -6488,7 +6494,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page4 used on input line 19.
  [283
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11515, page=5, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11516, page=5, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 5>
 Package pdftex.def Info: papers/10_diffusion.pdf , page5 used on input line 19.
@@ -6508,7 +6514,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page5 used on input line 19.
 [284
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11520, page=6, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11521, page=6, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 6>
 Package pdftex.def Info: papers/10_diffusion.pdf , page6 used on input line 19.
@@ -6527,7 +6533,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page6 used on input line 19.
  [285
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11527, page=7, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11528, page=7, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 7>
 Package pdftex.def Info: papers/10_diffusion.pdf , page7 used on input line 19.
@@ -6546,7 +6552,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page7 used on input line 19.
  [286
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11536, page=8, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11537, page=8, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 8>
 Package pdftex.def Info: papers/10_diffusion.pdf , page8 used on input line 19.
@@ -6565,7 +6571,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page8 used on input line 19.
  [287
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11543, page=9, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11544, page=9, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 9>
 Package pdftex.def Info: papers/10_diffusion.pdf , page9 used on input line 19.
@@ -6584,7 +6590,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page9 used on input line 19.
  [288
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11548, page=10, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11549, page=10, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 10>
 Package pdftex.def Info: papers/10_diffusion.pdf , page10 used on input line 19
@@ -6603,7 +6609,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page10 used on input line 19
  [289
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11553, page=11, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11554, page=11, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 11>
 Package pdftex.def Info: papers/10_diffusion.pdf , page11 used on input line 19
@@ -6622,7 +6628,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page11 used on input line 19
  [290
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11558, page=12, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11559, page=12, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 12>
 Package pdftex.def Info: papers/10_diffusion.pdf , page12 used on input line 19
@@ -6641,7 +6647,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page12 used on input line 19
 [291
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11563, page=13, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11564, page=13, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 13>
 Package pdftex.def Info: papers/10_diffusion.pdf , page13 used on input line 19
@@ -6660,7 +6666,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page13 used on input line 19
  [292
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11568, page=14, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11569, page=14, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 14>
 Package pdftex.def Info: papers/10_diffusion.pdf , page14 used on input line 19
@@ -6679,7 +6685,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page14 used on input line 19
  [293
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11574, page=15, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11575, page=15, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 15>
 Package pdftex.def Info: papers/10_diffusion.pdf , page15 used on input line 19
@@ -6698,7 +6704,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page15 used on input line 19
  [294
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11579, page=16, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11580, page=16, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 16>
 Package pdftex.def Info: papers/10_diffusion.pdf , page16 used on input line 19
@@ -6717,7 +6723,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page16 used on input line 19
  [295
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11615, page=17, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11616, page=17, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 17>
 Package pdftex.def Info: papers/10_diffusion.pdf , page17 used on input line 19
@@ -6736,7 +6742,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page17 used on input line 19
  [296
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11621, page=18, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11622, page=18, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 18>
 Package pdftex.def Info: papers/10_diffusion.pdf , page18 used on input line 19
@@ -6755,7 +6761,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page18 used on input line 19
  [297
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11628, page=19, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11629, page=19, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 19>
 Package pdftex.def Info: papers/10_diffusion.pdf , page19 used on input line 19
@@ -6774,7 +6780,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page19 used on input line 19
 [298
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11633, page=20, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11634, page=20, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 20>
 Package pdftex.def Info: papers/10_diffusion.pdf , page20 used on input line 19
@@ -6793,7 +6799,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page20 used on input line 19
  [299
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11639, page=21, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11640, page=21, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 21>
 Package pdftex.def Info: papers/10_diffusion.pdf , page21 used on input line 19
@@ -6812,7 +6818,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page21 used on input line 19
  [300
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11646, page=22, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11647, page=22, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 22>
 Package pdftex.def Info: papers/10_diffusion.pdf , page22 used on input line 19
@@ -6831,7 +6837,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page22 used on input line 19
  [301
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11652, page=23, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11653, page=23, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 23>
 Package pdftex.def Info: papers/10_diffusion.pdf , page23 used on input line 19
@@ -6850,7 +6856,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page23 used on input line 19
  [302
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11658, page=24, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11659, page=24, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 24>
 Package pdftex.def Info: papers/10_diffusion.pdf , page24 used on input line 19
@@ -6869,7 +6875,7 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page24 used on input line 19
  [303
 
  <./papers/10_diffusion.pdf>]
-<papers/10_diffusion.pdf, id=11664, page=25, 614.295pt x 794.97pt>
+<papers/10_diffusion.pdf, id=11665, page=25, 614.295pt x 794.97pt>
 File: papers/10_diffusion.pdf Graphic file (type pdf)
 <use papers/10_diffusion.pdf, page 25>
 Package pdftex.def Info: papers/10_diffusion.pdf , page25 used on input line 19
@@ -6924,9 +6930,9 @@ Package pdftex.def Info: papers/10_diffusion.pdf , page25 used on input line 19
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgfornament/vectorian/vectorian
 75.pgf)
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/sc' will be
-(Font)              scaled to size 10.0pt on input line 307.
+(Font)              scaled to size 10.0pt on input line 312.
 LaTeX Font Info:    Trying to load font information for T1+LinuxLibertineMonoT-
-TLF on input line 313.
+TLF on input line 318.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/libertine/T1LinuxLibertineMonoT-T
 LF.fd
@@ -6936,15 +6942,15 @@ File: T1LinuxLibertineMonoT-TLF.fd 2019/05/20 (autoinst) Font definitions for T
 LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/m/n' in size <10> no
 t available
 (Font)              Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' tried ins
-tead on input line 313.
+tead on input line 318.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineMonoT-TLF/regular/n' will be
-(Font)              scaled to size 10.0pt on input line 313.
+(Font)              scaled to size 10.0pt on input line 318.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `LinuxLibertineMonoT-TLF' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Trying to load font information for TS1+LinuxLibertineT-TLF
- on input line 314.
+ on input line 319.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/libertine/TS1LinuxLibertineT-TLF.
 fd
@@ -6952,7 +6958,7 @@ File: TS1LinuxLibertineT-TLF.fd 2017/03/20 (autoinst) Font definitions for TS1/
 LinuxLibertineT-TLF.
 )
 LaTeX Font Info:    Font shape `TS1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 10.0pt on input line 314.
+(Font)              scaled to size 10.0pt on input line 319.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `LinuxLibertineT-TLF' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
@@ -6975,13 +6981,13 @@ L3 programming layer <2026-01-19>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 26422 strings out of 467525
- 516689 string characters out of 5418982
- 929126 words of memory out of 5000000
- 54257 multiletter control sequences out of 15000+600000
+ 26429 strings out of 467525
+ 516828 string characters out of 5418982
+ 929178 words of memory out of 5000000
+ 54264 multiletter control sequences out of 15000+600000
  745698 words of font info for 236 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,17n,108p,1001b,678s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,17n,108p,1001b,686s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/libertine/LinLibertine
 MT.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/libertine/LinLibe
 rtineT.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/libertine/Lin
@@ -7027,10 +7033,10 @@ xlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026
 /texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2026/texmf-di
 st/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/t
 ype1/urw/times/utmri8a.pfb>
-Output written on output/main.pdf (307 pages, 24271112 bytes).
+Output written on output/main.pdf (307 pages, 25069761 bytes).
 PDF statistics:
- 11877 PDF objects out of 12825 (max. 8388607)
+ 11878 PDF objects out of 12825 (max. 8388607)
  5731 compressed objects within 58 object streams
  322 named destinations out of 1000 (max. 500000)
- 78923 words of extra memory for PDF output out of 89155 (max. 10000000)
+ 78928 words of extra memory for PDF output out of 89155 (max. 10000000)
 
